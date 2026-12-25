@@ -1,0 +1,29 @@
+---
+title: "Maroc : l'arrestation de l'exploitant de Kazu ne rend pas les données de 100 000 patients, et c'est la leçon"
+date: "2026-12-25"
+category: "Fuites de données"
+slug: "morocco-kazoo-arrest-100000-patients-data"
+summary: "Les autorités marocaines ont annoncé l'arrestation de l'exploitant du groupe Kazu utilisé pour atteindre des données de santé appartenant à des dizaines de milliers de personnes, dans une affaire qui recoupe une fuite de données de santé en Nouvelle-Zélande, tandis que le sort des données dérobées reste inconnu."
+cover: "/assets/covers/morocco-kazoo-arrest-100000-patients-data.webp"
+tags: ["Maroc", "Nouvelle-Zélande", "rançongiciel", "données de santé", "arrestation"]
+---
+
+La police néo-zélandaise a annoncé le 12 décembre que les autorités marocaines avaient arrêté une personne soupçonnée d'exploiter le groupe de rançongiciel Kazu, sous la supervision du parquet compétent, et que l'enquête internationale avait saisi son infrastructure numérique et des preuves — selon The Moorish Times et Le360 le 21 décembre et Assabah le 22 décembre. La police néo-zélandaise relie le groupe à l'attaque de décembre 2025 contre la plateforme Manage My Health, qui a touché les données personnelles et médicales d'environ 100 000 patients actuels et anciens en Nouvelle-Zélande, le groupe réclamant environ 111 000 dollars néo-zélandais pour ne pas publier ce qu'il avait pris.
+
+La police indique que les enquêtes ont établi un lien entre le groupe et au moins 42 victimes dans le monde sur les douze derniers mois, avec des demandes de rançon allant de 74 000 à 925 000 dollars néo-zélandais. Les partenaires de l'opération comprenaient les enquêtes de sécurité intérieure américaines, le département de la Justice, le CID de l'armée, le NCIS et les enquêtes criminelles de l'IRS, aux côtés de l'unité de traitement judiciaire et d'analyse de la Gendarmerie royale marocaine ; les autorités américaines ont saisi un domaine et des serveurs utilisés pendant plus d'un an contre des infrastructures critiques.
+
+À première vue, la nouvelle est une victoire : une opération conjointe, un suspect détenu, une infrastructure saisie. Ce qui mérite une pause, c'est que la victoire ne rend pas une seule donnée aux patients. La rançon était une exigence contre la publication, les données ont été copiées avant toute arrestation, et une copie volée n'est pas récupérée par une décision de justice. La vraie question commence là : qu'est-ce qui rend les données d'un hôpital plus dangereuses que d'autres ?
+
+La condition technique de ce cas n'est pas une vulnérabilité rare mais un modèle économique : un opérateur unique avec une infrastructure louée, visant des organisations qui ne peuvent pas se permettre d'arrêt, et demandant des sommes modérées qu'une petite entreprise paie vite. Les données de santé sont particulièrement mauvaises à perdre parce qu'elles ne changent pas : on change un mot de passe, on refait une carte, on change un numéro de téléphone, mais pas une maladie passée, un résultat d'analyse ou un diagnostic. C'est pourquoi les données de 100 000 patients restent un risque permanent et non un incident qui se referme.
+
+Qui est réellement exposé ici ? Le patient dont les données se trouvaient sur cette plateforme, et le danger ne s'arrête pas au message qui l'informe. Ce qui s'arrête, c'est le danger pour ceux qui croient qu'un changement de mot de passe règle l'affaire : un mot de passe protège un compte, pas un diagnostic publié. Le risque pratique apparaît des années plus tard, dans une assurance refusée, dans un message qui fait chanter avec la connaissance d'une maladie que la personne voulait cacher, ou dans une fraude à l'identité médicale.
+
+Ceux qui se croient exposés sans l'être sont les clients de la plateforme dans un autre pays : l'incident concerne des patients néo-zélandais, l'arrestation a eu lieu au Maroc, et les deux ensemble ne signifient pas que quiconque utilise une application de santé dans la région est une cible. Mais les deux ensemble signifient autre chose : l'acteur et le lieu n'ont pas de lien, et le pays de l'arrestation n'est pas celui des victimes.
+
+La décision qu'un responsable d'un établissement de santé devrait prendre tient en trois points. D'abord traiter les données de santé comme une responsabilité permanente et non comme un fichier remplaçable : protéger des données qui ne peuvent pas changer doit passer avant la protection de données rééditables, pas au même niveau. Ensuite réduire ce qui est collecté, car chaque champ inutile au soin devient une obligation permanente après une fuite. Troisièmement supposer qu'un groupe à opérateur unique peut vous viser : ce cas montre qu'une petite infrastructure peut atteindre 42 victimes en un an et qu'il n'y faut pas d'armée.
+
+Pour les institutions de la région, il y a une leçon supplémentaire sur le signalement : ce qui a rendu cette opération possible, c'est que la victime a signalé, et l'enquête est partie d'un incident documenté en Nouvelle-Zélande en décembre 2025 pour aboutir à une arrestation au Maroc un an plus tard. Une institution qui cache son incident ne protège pas sa réputation, elle se prive de la chance que son cas devienne un dossier que d'autres poursuivent.
+
+Un point juridique doit être dit clairement : l'identité du suspect n'a pas été publiée, il est innocent jusqu'à preuve du contraire, l'affaire est devant les tribunaux marocains, et la police néo-zélandaise a indiqué ne pas pouvoir en dire plus. Ce que nous savons aujourd'hui est donc ce que la police a annoncé, non ce qu'un tribunal décidera.
+
+Ce que nous ne savons pas : si les données ont été récupérées ou supprimées, combien des 42 victimes ont réellement payé, si d'autres personnes seront poursuivies, et ce qu'il advient des patients dont les données sont encore proposées ou stockées par leurs acheteurs. Une arrestation arrête un crime ; elle ne restaure pas la vie privée.
