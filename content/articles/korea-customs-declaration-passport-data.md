@@ -29,5 +29,3 @@ La décision qu'un responsable d'un portail de services publics dans un pays ara
 Il reste au voyageur : surveiller les messages prétendant venir des douanes dans les semaines à venir, ne pas saisir de données de passeport dans un lien reçu par message, et se méfier d'un appel demandant de confirmer une « déclaration en attente » ou de payer une amende.
 
 Ce que nous ne savons pas encore : qui a mené l'attaque, pourquoi l'administration l'a décrite comme assistée par IA, la fenêtre exacte des enregistrements exposés, et si des numéros de passeport complets sont sortis ou sont restés masqués comme elle l'a dit. L'administration indique que l'enquête se poursuit.
-
-Description de couverture (style 2, sans texte de source, logo seul) : un hall d'arrivée d'aéroport international la nuit, des voyageurs remplissant des formulaires sur leur téléphone, un panneau lumineux sans texte lisible, sans logos. Catégorie : Fuites de données. Étiquettes : Corée du Sud, douanes, données des voyageurs, passeports, conservation des données, hameçonnage.

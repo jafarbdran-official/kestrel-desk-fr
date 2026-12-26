@@ -27,5 +27,3 @@ La décision qu'un responsable d'un opérateur arabe devrait prendre après ce c
 Pour l'utilisateur, une décision simple qui n'exige pas d'avocat : une carte achetée sans identité est une carte qui peut servir en votre nom ou contre vous, et demander la pièce à l'achat n'est pas une humiliation mais le maillon qui permet de savoir qui a envoyé le message qui vous extorque.
 
 Ce que nous ne savons pas : le détail des manquements par opérateur, si les amendes seront contestées en justice, si les indicateurs de mesure ont été publiés et si la méthode de contrôle a changé entre 2024 et 2026. Le communiqué a donné des totaux et des motifs généraux et n'a publié aucun tableau de mesure.
-
-Description de couverture (style 2, sans texte de source, logo seul) : une étagère de cartes SIM emballées avec devant un carnet de noms ouvert et un stylo, sans visages et sans logos. Catégorie : Actualités. Étiquettes : Algérie, télécommunications, identification des abonnés, amendes, qualité de service, Mobilis.

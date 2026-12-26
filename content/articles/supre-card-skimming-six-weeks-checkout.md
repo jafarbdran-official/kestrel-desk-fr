@@ -27,5 +27,3 @@ La décision qu'un responsable d'une boutique en ligne arabe devrait prendre tie
 Pour le client, une décision simple : si vous avez payé dans une boutique pendant une période suspecte, surveillez votre relevé au moins deux semaines et demandez une nouvelle carte si un débit inconnu apparaît, car une carte volée est généralement utilisée des semaines plus tard, pas le jour même.
 
 Ce que nous ne savons pas : si les cartes ont réellement été utilisées, combien de personnes exactement ont été volées, si l'entreprise révélera des détails sur le fournisseur par lequel le code est entré, et si les fournisseurs hébergeant les scripts changeront leurs pratiques. Ce que nous savons : six semaines se sont écoulées avant la détection, et la détection est venue de chercheurs extérieurs, non de la boutique.
-
-Description de couverture (style 2, sans texte de source, logo seul) : l'écran d'un téléphone affichant une page de paiement éclairée dans une voiture la nuit et un reflet de lumière sur la vitre, sans visages et sans logos. Catégorie : Fuites de données. Étiquettes : Supré, skimming de cartes, commerce en ligne, WebRTC, code tiers, Australie.
