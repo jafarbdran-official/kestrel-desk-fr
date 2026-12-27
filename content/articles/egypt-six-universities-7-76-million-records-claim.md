@@ -1,12 +1,21 @@
 ---
 title: "Égypte : 7,76 millions d'enregistrements pour six universités publiques, et la bonne question parlementaire n'est pas de savoir si la fuite est réelle"
 date: "2026-12-25"
+updated: "2026-12-27"
 category: "Fuites de données"
 slug: "egypt-six-universities-7-76-million-records-claim"
 summary: "Marwa Burayṣ, députée à la Chambre des représentants égyptienne, a déposé une demande d'information auprès des ministres des communications et de l'enseignement supérieur sur la protection des données personnelles dans les organismes publics, après la circulation d'enregistrements attribués à six universités publiques, environ 7,76 millions d'enregistrements. Elle a déclaré clairement que l'exactitude des informations et l'ampleur de la fuite n'ont pas été vérifiées."
 cover: "/assets/covers/egypt-six-universities-7-76-million-records-claim.webp"
 tags: ["Égypte", "universités", "données personnelles", "parlement", "bases de données"]
 ---
+
+Mise à jour, 27 décembre 2026 : nous avons ajouté deux paragraphes sur le retard de plus de cinq ans du décret d'application de la loi 151 de 2020 sur la protection des données personnelles, et sur le fait que le chiffre publié n'a été compté par personne. L'adresse et la date de publication d'origine sont inchangées.
+
+Cette phrase, « non vérifiés de façon indépendante », est le plus important de l'article, car elle signifie que le grand chiffre repris partout n'est pas le résultat d'une enquête mais du matériel en circulation. Qui lit 7,76 millions suppose que quelqu'un les a comptés, alors que personne ne les a encore comptés. La différence entre un chiffre annoncé et un chiffre vérifié n'est pas un détail journalistique, c'est la différence entre un incident géré et un incident géré par la rumeur.
+
+Le contexte fourni par la députée élargit l'affaire au-delà des universités : la loi de protection des données personnelles 151 de 2020 a été promulguée, mais son décret d'application a été retardé de plus de cinq ans alors que la loi fixait un délai de six mois, avant de paraître par le décret 816 de 2025. Les institutions ont donc vécu des années dans une situation où la règle était annoncée et les détails absents, où le fonctionnaire ne sait pas exactement quoi faire et le citoyen ne sait pas ce à quoi il a droit.
+
+<p>Pour comparer, nous avons déjà publié sur <a href="/2026/12/saudi-data-classification-cross-border.html">la classification des données en Arabie saoudite</a>, <a href="/2026/12/difc-data-protection-rules-ai.html">les règles de protection des données au DIFC</a> et <a href="/2026/12/algeria-telecom-fines-subscriber-files.html">les dossiers d'abonnés en Algérie</a>.</p>
 
 Marwa Burayṣ, députée à la Chambre des représentants égyptienne, a déposé une demande d'information auprès du ministre des communications et des technologies de l'information et de celui de l'enseignement supérieur et de la recherche scientifique, sur l'efficacité de la protection des données personnelles dans les organismes publics et sur la question de savoir si les dépenses publiques de transformation numérique sécurisent réellement les bases de données — selon des articles d'Al-Masry Al-Youm et d'Al-Nahar du 24 décembre. La demande repose sur la circulation d'enregistrements électroniques attribués à six universités publiques — Le Caire, Benha, Kafr El-Cheikh, South Valley, Sadat City et Al-Asher — pour un total annoncé proche de 7,76 millions d'enregistrements répartis en 87 tableaux électroniques, contenant, selon ce qui circule, des données personnelles, académiques et administratives, dont des numéros d'identité nationale, des données de passeport, des numéros de téléphone et des identifiants de connexion pour certains systèmes.
 
