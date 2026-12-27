@@ -47,3 +47,5 @@ Le marché de la tablette économique dans la région arabe repose sur deux usag
 ### Mon avis
 
 Cette tablette comprend bien sa fonction : grand écran, batterie énorme et prix bas, avec des compromis clairs sur la performance. C'est la bonne forme d'une tablette économique, car celui qui l'achète ne veut pas faire tourner des jeux lourds mais regarder, lire et téléphoner.
+
+Le chiffre qui mérite qu'on s'y arrête est celui des 1400 cycles de charge : OPPO annonce ouvertement la durée de vie de la batterie, ce qui est rare dans cette catégorie. Si les fabricants publiaient ce chiffre sur tous leurs appareils, le choix serait bien plus simple, car c'est la durée de vie de la batterie qui détermine réellement celle d'une tablette.

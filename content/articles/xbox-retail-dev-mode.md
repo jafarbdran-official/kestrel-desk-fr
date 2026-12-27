@@ -45,3 +45,5 @@ Mais l'obstacle principal reste hors de ces changements : l'accès au marché. P
 ### Mon avis
 
 Le plus important ici n'est pas le FSR mais la fin de l'approbation préalable des idées. Qu'un petit studio attende deux semaines pour savoir si son concept est accepté est exactement le type d'obstacle qui pousse les développeurs vers le PC. Supprimer cette étape dit que Microsoft veut entendre parler des jeux après qu'ils sont faits, pas avant qu'ils soient commencés.
+
+Mais un déverrouillage partiel reste partiel : une console du commerce aux fonctions manquantes n'équivaut pas à un kit de développement et peut créer des problèmes difficiles à diagnostiquer, car la différence entre les deux appareils n'est pas expliquée. J'espère que Microsoft publiera un tableau clair de ce qui manque, pour que le développeur sache quand du vrai matériel est nécessaire.

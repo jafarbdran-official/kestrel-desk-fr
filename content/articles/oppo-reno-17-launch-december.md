@@ -41,3 +41,5 @@ Il n'y a pas de prix pour l'une ou l'autre version, pas de liste de marchés pr�
 ### Mon avis
 
 Le plus important dans ces fuites n'est pas la date mais le design : le motif appelé chat flottant au dos ressemble à ce que les fabricants chinois font d'habitude dans le milieu de gamme pour attirer ceux qui veulent un téléphone qui ait l'air différent. Cela peut être une carte gagnante sur le marché arabe, où l'apparence vend avant les chiffres.
+
+Mais la classe dans laquelle travaille Reno est devenue très encombrée, et le Snapdragon 7 Gen 4 ne suffit pas à lui seul à concurrencer maintenant que d'autres entreprises ont répandu des puces plus fortes au même prix. Le succès de l'appareil se mesurera à son prix plus qu'à toute caractéristique, et OPPO n'a pas encore annoncé le prix.

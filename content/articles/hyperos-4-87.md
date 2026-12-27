@@ -21,3 +21,5 @@ Un matériau de verre doux et des effets de lumière qui réagissent au toucher 
 ### Disponibilité
 
 La page indique que le déploiement commence début novembre 2026 et que le calendrier est estimatif et varie selon la région, l'opérateur et le modèle.
+
+Mon avis : les chiffres viennent de tests internes de l'entreprise, et un écart d'une fraction de seconde entre deux versions du système demande une mesure indépendante.

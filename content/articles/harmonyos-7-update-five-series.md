@@ -39,3 +39,5 @@ Séparément, IT之家 a signalé le 7 décembre que la même version ajoutait u
 ### Mon avis
 
 Le plus important dans cette mise à jour n'est ni la barre d'IA ni les fonds, mais l'accès à iCloud. Une entreprise qui construit un système entièrement fermé ouvre une porte au service d'un concurrent : elle comprend donc que ses utilisateurs possèdent aussi des appareils Apple et ont besoin de leurs fichiers. C'est un aveu pratique que le verrouillage total n'est plus possible.
+
+En revanche, la quantité de petites fonctions dans une seule mise à jour rend difficile pour l'utilisateur de savoir ce qui a vraiment changé. J'aimerais que Huawei publie des notes brèves en cinq points plutôt qu'une longue liste, car une fonction que l'utilisateur ne connaît pas n'existe pas. J'ajouterais que la disponibilité sans limite ne signifie pas que chaque appareil recevra la mise à jour le même jour, seulement que l'entreprise ne limite plus le nombre d'utilisateurs, la distribution restant par vagues selon le modèle et la région.

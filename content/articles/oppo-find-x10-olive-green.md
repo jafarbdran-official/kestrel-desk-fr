@@ -45,3 +45,5 @@ Il n'est pas certain que la version vert olive arrive sur les marchés du Moyen-
 ### Mon avis
 
 Lancer une nouvelle couleur est devenu un substitut bon marché au lancement d'un appareil. Ce n'est pas un défaut en soi, mais cela montre que le cycle d'innovation du haut de gamme est devenu plus lent que le cycle marketing. Les entreprises ont besoin d'actualité tous les deux mois, le matériel ne change pas tous les deux mois, alors elles comblent le vide avec des couleurs.
+
+Ce qui mérite un suivi, c'est le prix plus que la couleur. Si la version vert olive n'arrive qu'avec la configuration la plus haute, c'est une hausse de coût et non une option supplémentaire, et l'acheteur doit le savoir avant de décider.

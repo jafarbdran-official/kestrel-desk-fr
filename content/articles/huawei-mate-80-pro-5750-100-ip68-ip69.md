@@ -21,3 +21,5 @@ Un capteur principal de 50 MP avec ouverture variable de f/1,4 à f/4,0 et stabi
 ### Mémoire et batterie
 
 16 Go de mémoire et 512 Go de stockage, sans carte externe. Une batterie de 5750 mAh avec une charge filaire jusqu'à 100 W et sans fil jusqu'à 80 W. Le système est EMUI 15.0. La page officielle des caractéristiques n'indique ni prix ni date de lancement : à vérifier dans la boutique officielle de votre pays.
+
+Mon avis : la charge sans fil à 80 W et l'ouverture variable sont les points les plus marquants de la page, tandis que les performances réelles demandent des tests indépendants.

@@ -17,3 +17,5 @@ Selon le communiqué, le M6 intègre un processeur jusqu'à 12 cœurs (deux de p
 ### Pour qui ?
 
 Apple vise les familles, les étudiants, les créateurs débutants et les petites entreprises. La machine fonctionne sous macOS 27.
+
+Mon avis : les propriétaires d'un iMac M1 ou Intel sentiront la différence, alors que pour un possesseur de M4 le saut sera bien plus faible que ne le suggèrent les titres. Il faut lire les comparaisons d'Apple avec prudence, car chaque chiffre est mesuré face à une machine précise. Le prix et la date de disponibilité ne figurent pas dans la partie du communiqué couverte ici : à vérifier sur la page officielle d'Apple.
