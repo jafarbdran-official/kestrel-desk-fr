@@ -1,0 +1,31 @@
+---
+title: "La banque numérique grecque Snappi : ce qui a fuité n'est pas un mot de passe, c'est de quoi usurper un client au téléphone"
+date: "2026-12-27"
+category: "Fuites de données"
+slug: "snappi-greek-bank-breach"
+summary: "La banque numérique grecque Snappi a déclaré avoir subi une cyberattaque le 24 décembre et que les données potentiellement touchées comprennent les informations personnelles de 20 737 clients, selon un communiqué publié par la banque le 25 décembre et un reportage de l'agence Anadolu du 26 décembre."
+cover: "/assets/covers/snappi-greek-bank-breach.webp"
+tags: ["Grèce", "Snappi", "banques numériques", "usurpation d'identité", "données clients", "vérification"]
+---
+
+La banque numérique grecque Snappi a déclaré avoir subi une cyberattaque le 24 décembre et que les données potentiellement touchées comprennent les informations personnelles de 20 737 clients, selon un communiqué publié par la banque le 25 décembre et un reportage de l'agence Anadolu du 26 décembre.
+
+La banque indique que les détails varient selon le client et peuvent inclure le nom complet, le numéro fiscal, les coordonnées, l'adresse et la date de naissance, ainsi que les données de compte, de transactions, de prêts et de cartes, qu'un petit nombre de cas inclut un numéro de carte d'identité ou de passeport, et que certains cas incluent les données de tiers ayant effectué des virements avec des clients de la banque.
+
+La banque précise que les mots de passe, les codes PIN, les cryptogrammes des cartes et les numéros de carte complets sous forme lisible ne figurent pas parmi les données touchées, qu'elle a pris immédiatement des mesures pour contenir l'incident et protéger ses systèmes, qu'elle a informé les autorités de régulation et les clients concernés, que ses services fonctionnent normalement, qu'elle n'a vu aucun indice d'atteinte à l'argent des clients et qu'elle travaille avec des spécialistes indépendants sur l'enquête.
+
+L'article mérite une lecture sous un angle : la liste de ce qui n'a pas fuité. La banque a rassuré en indiquant que les mots de passe, les PIN et les numéros de carte complets n'étaient pas sortis, ce qui compte vraiment, mais ce n'est pas la réponse à la question que se pose tout fraudeur. Un fraudeur n'a pas besoin de votre mot de passe s'il connaît votre nom complet, votre numéro fiscal, votre adresse, votre date de naissance et votre numéro de compte, car il peut appeler une autre institution et parler comme vous : ce sont mes données, je veux changer mon numéro de téléphone.
+
+Le numéro fiscal grec n'est pas un secret au sens technique, mais avec la date de naissance et l'adresse il forme ce que beaucoup d'institutions utilisent pour vérifier l'identité au téléphone. La fuite ne donne donc pas une clé à l'attaquant, elle lui donne les bonnes réponses aux questions posées au service client.
+
+Le deuxième point où il faut s'arrêter est que les données ne se limitent pas aux clients de la banque : celui qui a viré de l'argent à un client, ou en a reçu, peut être dans le même ensemble, sans avoir ouvert de compte, sans avoir accepté de conditions et, le plus souvent, sans avoir reçu d'avis. Cela élargit l'incident en silence : la victime peut ici être quelqu'un sans lien avec la banque au-delà d'un seul virement.
+
+La condition technique, la banque ne l'a pas révélée : le communiqué ne dit ni comment les attaquants sont entrés, ni quel système a été visé, ni combien de temps ils sont restés. Une institution qui publie sans ces détails ne ment pas, mais elle laisse ouverte la question la plus importante : la porte est-elle encore ouverte ou a-t-elle été fermée ?
+
+Qui est réellement exposé ? Le client dont le compte était actif avant le 24 décembre, et aussi celui qui a traité avec lui par virement. Qui se croit exposé sans l'être ? Quiconque a lu « banque » et a supposé que tous les clients de n'importe quelle banque grecque sont sur la liste, et quiconque a supposé que son argent était en danger immédiat alors que la banque ne voit aucun indice d'atteinte aux fonds. La différence entre vol d'identité et vol d'argent est fondamentale : le premier se dépense dans d'autres institutions et n'apparaît jamais sur votre relevé.
+
+La décision qu'un responsable d'une banque ou institution financière arabe doit prendre après un tel incident tient en quatre points. Premièrement, repenser les questions de vérification téléphonique, car toute question dont la réponse figure dans une base fuitée n'est plus une question de sécurité mais d'identification. Deuxièmement, prévenir les non-clients : celui qui a viré de l'argent à un client est dans les données et mérite de le savoir. Troisièmement, ne pas s'arrêter à « aucun indice d'atteinte aux fonds », mais expliquer ce que le client fait les jours suivants, car rassurer sans agir produit une confiance qui ne protège pas. Quatrièmement, surveiller les tentatives d'ouverture de comptes ou de prêts au nom des clients touchés dans les semaines suivantes, car c'est l'usage attendu de telles données. Le moment mérite aussi attention : l'incident est tombé le 24 décembre, jour de personnel réduit et de surveillance allégée, et a été annoncé le lendemain. Ce n'est pas un hasard, les attaquants choisissent fêtes et week-ends parce que le temps de réponse s'allonge, et une institution qui planifie les jours fériés comme les jours ouvrés est moins exposée. Dans la région arabe, où les longues vacances abondent et où les rotations changent, ce point est le plus facile à appliquer et le plus souvent oublié, et c'est pourquoi le premier point de toute plan de réponse est une vraie permanence le jour de la fête, non un numéro écrit sur une feuille.
+
+Pour le client, les étapes concrètes sont : surveiller tout contact demandant de confirmer des données ou un code à usage unique, refuser ce type de demande puisque la banque dit ne jamais la faire, demander une alerte à chaque changement des données du compte, et être attentif aux messages citant son nom et son numéro fiscal, car ils seront plus convaincants que d'habitude.
+
+Ce que nous ne savons pas encore : comment la fuite a eu lieu, quel système a été visé, combien de temps a duré l'accès non autorisé et si les données ont été publiées ou restent chez l'attaquant. La banque dit que l'enquête se poursuit avec des spécialistes indépendants.
