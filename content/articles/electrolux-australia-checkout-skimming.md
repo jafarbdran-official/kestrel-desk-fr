@@ -1,0 +1,29 @@
+---
+title: "Electrolux : un script malveillant a tourné trois mois et demi, et l'entreprise l'a découvert le jour de Noël"
+date: "2026-12-27"
+category: "Fuites de données"
+slug: "electrolux-australia-checkout-skimming"
+summary: "Le fabricant suédois d'électroménager Electrolux a déclaré dimanche 27 décembre qu'environ 18 000 clients pourraient être touchés par une cyberattaque ayant volé leurs données, dont des données de cartes de paiement, dans cinq de ses boutiques en ligne en Australie, selon Reuters et l'agence australienne AAP."
+cover: "/assets/covers/electrolux-australia-checkout-skimming.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+L'entreprise indique enquêter sur un incident « impliquant un script malveillant » placé sans autorisation « en utilisant un accès détenu par l'un de nos fournisseurs », que le script redirigeait les clients vers un formulaire non autorisé demandant nom, courriel et adresse postale, numéro de téléphone et données de carte, et que les données ont pu être « recueillies frauduleusement par le tiers malveillant » entre le 1er septembre et le 25 décembre.
+
+L'entreprise dit avoir résolu le problème, qui touchait surtout les boutiques de pièces détachées et d'accessoires, le samedi, que les sites fonctionnent depuis lors y compris le paiement, que des mesures de sécurité ont été ajoutées et la surveillance renforcée, qu'elle commencera à contacter les clients possiblement touchés dès qu'elle aura clarifié leurs coordonnées, et leur a conseillé de vérifier leurs relevés de carte et de s'adresser à leur banque pour toute opération suspecte.
+
+Le chiffre le plus important n'est pas 18 000 mais la durée : du 1er septembre au 25 décembre. Le script a tourné environ trois mois et demi, a traversé une saison d'achats entière, et n'a été découvert que le jour de Noël, un jour où les équipes travaillent à effectif réduit. Cela mène à la question que tout responsable doit poser : qu'est-ce qui surveillait le paiement pendant tout ce temps ?
+
+La condition technique ici n'est pas une faille du logiciel de la boutique mais une relation fournisseur. Le communiqué dit que le script a été placé avec un accès détenu par un fournisseur, c'est-à-dire que la porte n'a pas été forcée de l'extérieur mais ouverte depuis la chaîne d'approvisionnement. Cet accès n'apparaît pas dans les journaux de connexions étrangères, car c'est une connexion légitime avec un compte légitime, et il n'apparaît pas dans l'examen du pare-feu, car ce n'est pas une attaque du pare-feu. Il n'apparaît que si quelqu'un surveille ce qui se charge sur la page de paiement, non qui entre dans le réseau.
+
+Ce qui rend le cas plus grave que sa taille, c'est que le script n'a pas volé une base de données, il a intercepté ce que le client tapait à cet instant. La différence compte : une base se vole une fois et la porte se ferme, tandis qu'un formulaire faux continue de fonctionner tant que quelqu'un y écrit, collectant carte après carte.
+
+Qui est réellement exposé ? Celui qui a acheté dans l'une des cinq boutiques et payé par carte sur cette période, probablement un client qui cherche une pièce pour un appareil ancien, quelqu'un qui arrive par une recherche et non par la publicité, qui n'a peut-être jamais acheté à l'entreprise et n'y reviendra pas. Qui se croit exposé sans l'être ? Celui qui a acheté un appareil Electrolux chez un autre revendeur, et celui qui a lu « Electrolux » et a supposé que toute l'entreprise mondiale était touchée, alors que le communiqué concerne les boutiques australiennes et le service de pièces.
+
+Il faut noter que l'incident s'inscrit dans une vague australienne liée : Reuters rapporte que Kmart et Aldi ont signalé des attaques distinctes la même semaine, que le ministère de l'Intérieur a été touché sur plusieurs services en ligne, et que Woolworths a subi des attaques début décembre qui ont perturbé sa distribution et ses magasins et l'ont obligé à fermer son service en ligne. Une entreprise qui traite un tel incident comme isolé manque le point que les attaquants essaient le même script sur beaucoup de sites à la fois.
+
+La décision qu'un responsable d'une boutique en ligne arabe doit prendre tient en quatre points. Premièrement, surveiller ce qui se charge sur la page de paiement elle-même, pas seulement qui entre dans le réseau, car ce type d'attaque travaille depuis l'intérieur de la page. Deuxièmement, limiter l'accès des fournisseurs au minimum et le révoquer à la fin du travail, car un ancien compte fournisseur encore actif est une porte ouverte sous un nom légitime. Troisièmement, comparer automatiquement chaque changement de la page de paiement à une copie de référence, car un script qui redirige vers un autre formulaire est un changement détectable si quelqu'un compare. Quatrièmement, tester le paiement de l'extérieur régulièrement, c'est-à-dire acheter comme un client et observer où vont les données, car un test interne ne voit pas ce que voit le navigateur. S'y ajoute une clause contractuelle avec chaque fournisseur : qui détient un accès, à quelle partie, quand il est révoqué et qui supporte le coût d'un incident si son accès est utilisé, car une entreprise qui ne sait pas qui ouvre sa porte ne peut pas la fermer.
+
+Pour le client, les étapes concrètes sont : examiner le relevé des quatre derniers mois à la recherche d'une opération inconnue, prévenir la banque immédiatement, demander une nouvelle carte s'il a payé dans l'une de ces boutiques sur cette période, et se méfier d'un message citant les détails d'une ancienne commande, car qui a collecté la carte a collecté avec elle le nom, l'adresse et le téléphone.
+
+Ce que nous ne savons pas encore : combien des 18 000 ont réellement payé, si les données ont été publiées ou restent chez l'attaquant, quel fournisseur détenait cet accès et si on lui a dit que son compte a été utilisé. L'entreprise dit que l'enquête se poursuit.
