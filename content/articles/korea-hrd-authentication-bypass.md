@@ -1,6 +1,6 @@
 ---
 title: "Corée du Sud : 80 000 utilisateurs sur deux sites publics de l'emploi, et la faille était un contournement de l'authentification"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Fuites de données"
 slug: "korea-hrd-authentication-bypass"
 summary: "Le Service de développement des ressources humaines de Corée, agence rattachée au ministère du Travail, a annoncé le 20 décembre que les données de 80 839 utilisateurs de ses sites Normes nationales de compétences et Banque des compétences professionnelles avaient fuité après une attaque externe sur les deux sites."

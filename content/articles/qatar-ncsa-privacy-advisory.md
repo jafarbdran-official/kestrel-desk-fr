@@ -1,6 +1,6 @@
 ---
 title: "Qatar : une note officielle sur les technologies de protection de la vie privée, et qui décide de ce qu'est une garantie « appropriée »"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Vie privée"
 slug: "qatar-ncsa-privacy-advisory"
 summary: "L'Agence nationale de cybersécurité du Qatar a publié une note d'orientation sur les technologies de protection de la vie privée, préparée par son département de protection de la vie privée des données personnelles."

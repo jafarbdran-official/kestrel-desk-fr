@@ -1,6 +1,6 @@
 ---
 title: "Vodafone : ce qui a fuité n'est pas une carte mais un numéro de compte et un code guichet, et c'est la clé d'un autre type de fraude"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Fuites de données"
 slug: "vodafone-uk-bank-details-breach"
 summary: "Vodafone au Royaume-Uni a déclaré dimanche 27 décembre qu'un tiers non autorisé a accédé à des « informations limitées » sur certains de ses clients lors d'une attaque détectée le 22 décembre, qu'elle a mis hors service les systèmes concernés immédiatement et que les clients touchés sont moins de 25 000, selon le Guardian, l'Associated Press et BleepingComputer."

@@ -1,6 +1,6 @@
 ---
 title: "Jordanie : un groupe de rançongiciel revendique 38 Go dérobés à ATICO-Fakhreldin, l'entreprise n'a rien dit"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Rançongiciels"
 slug: "atico-fakhreldin-interlock-jordan"
 summary: "Le groupe Interlock a annoncé le 23 décembre avoir pénétré le groupe jordanien ATICO-Fakhreldin et dérobé plus de 38 gigaoctets de données, et a publié cette affirmation sur son propre site de fuites. Deux médias jordaniens, Khaberni et Klyoum, ont repris l'information le 26 décembre, ont décrit la cible comme un groupe de restauration jordanien connu et ont cité la plateforme de suivi Ransomware.live : le groupe a…"

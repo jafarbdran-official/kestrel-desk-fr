@@ -1,6 +1,6 @@
 ---
 title: "Electrolux : un script malveillant a tourné trois mois et demi, et l'entreprise l'a découvert le jour de Noël"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Fuites de données"
 slug: "electrolux-australia-checkout-skimming"
 summary: "Le fabricant suédois d'électroménager Electrolux a déclaré dimanche 27 décembre qu'environ 18 000 clients pourraient être touchés par une cyberattaque ayant volé leurs données, dont des données de cartes de paiement, dans cinq de ses boutiques en ligne en Australie, selon Reuters et l'agence australienne AAP."

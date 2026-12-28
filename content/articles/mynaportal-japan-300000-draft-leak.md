@@ -1,6 +1,6 @@
 ---
 title: "Japon : les données de 300 000 personnes fuitent de Mynaportal, et il s'agit surtout de demandes jamais déposées"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Fuites de données"
 slug: "mynaportal-japan-300000-draft-leak"
 summary: "L'Agence numérique du Japon a annoncé le 25 décembre que les données d'environ 300 000 personnes avaient pu fuiter du portail gouvernemental Mynaportal, après un accès non autorisé au système de demandes en ligne et au service guichet unique de création d'entreprises."

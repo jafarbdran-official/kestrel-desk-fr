@@ -1,6 +1,6 @@
 ---
 title: "Alberta : 350 000 personnes dans des systèmes de test, et des numéros qui ne se changent pas"
-date: "2026-12-27"
+date: "2026-12-28"
 category: "Fuites de données"
 slug: "alberta-test-systems-breach"
 summary: "Le gouvernement de la province canadienne d'Alberta indique qu'un incident de sécurité lui a été signalé le 12 décembre, qu'une enquête a confirmé que quelqu'un est entré sans autorisation dans des systèmes gouvernementaux, a volé des informations et en a publié une partie en ligne, et que ce qui a pu être exposé comprend des noms, dates de naissance, adresses, numéros de carte santé de l'Alberta et numéros…"
