@@ -1,0 +1,31 @@
+---
+title: "Votre colis est bloqué, payez une petite taxe : pourquoi les petits montants marchent mieux que les grosses sommes"
+date: "2026-12-20"
+category: "Fuites de données"
+slug: "votre-colis-est-bloque-payez-une-petite"
+summary: "Le 14 décembre, le ministère koweïtien des Communications a mis en garde contre des courriels usurpant le nom de Kuwait Post et contenant des liens demandant le paiement de frais postaux ou la saisie de données personnelles et bancaires, selon le quotidien Al-Anbaa qui citait le communiqué du ministère, et un résumé publié le lendemain par le site Kuwait One."
+cover: "/assets/covers/votre-colis-est-bloque-payez-une-petite.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+Le 14 décembre, le ministère koweïtien des Communications a mis en garde contre des courriels usurpant le nom de Kuwait Post et contenant des liens demandant le paiement de frais postaux ou la saisie de données personnelles et bancaires, selon le quotidien Al-Anbaa qui citait le communiqué du ministère, et un résumé publié le lendemain par le site Kuwait One. Le ministère a indiqué que le courriel n'est pas un canal reconnu par Kuwait Post pour communiquer avec les clients au sujet du paiement des frais, que cette communication se fait par les bureaux de poste agréés des quartiers résidentiels, et a appelé à ne pas interagir avec les messages, ne pas ouvrir leurs liens et ne pas partager de données.
+
+La formule décrite par le résumé est celle que voit quiconque achète en ligne dans la région : un message disant que votre colis est bloqué et qu'il faut payer une petite taxe pour une nouvelle livraison, avec un lien vers une page qui ressemble à un site officiel, demandant le numéro de carte puis le code de vérification envoyé sur votre téléphone. La petite somme est l'appât, ce qui est vraiment recherché, c'est le code.
+
+L'idée qui mérite qu'on s'y arrête, c'est que le succès de ce type ne repose pas sur la cupidité mais sur le calcul. L'escroc ne demande pas à la victime de virer une grosse somme, il demande un petit chiffre dans un contexte quotidien : qui attend un colis sait que des frais de dédouanement ou de nouvelle livraison existent, et que les payer par un lien n'est pas étrange dans un monde où tout est devenu numérique. L'objection naturelle « je ne vais pas perdre grand-chose » est exactement ce qui ouvre la porte.
+
+La condition technique qui complète la chaîne, c'est le code de vérification. L'escroc qui a obtenu le numéro de carte ne peut pas l'utiliser seul dans la plupart des systèmes modernes, car il lui faut le code envoyé au téléphone de la victime. C'est pourquoi la fausse page ne se contente pas de la carte : elle affiche un champ pour le code, et peut le renvoyer ou demander à la victime de le saisir « pour confirmer l'opération ». Le moment où le code est saisi sur une page qui n'est pas celle de la banque est le moment où une tentative de vol devient un vol.
+
+Le groupe exposé ici est plus large que celui qui traite avec la poste officielle. Ces dernières années, beaucoup de gens du Golfe commandent des produits à des boutiques en ligne étrangères, le colis arrive par un transporteur ou par la poste, et « la petite taxe » fait partie de l'expérience. L'escroc ne vise pas l'usager de la poste publique, mais celui qui attend quelque chose, et qui attend quelque chose ne réfléchit pas beaucoup.
+
+Une raison saisonnière accroît la sensibilité maintenant : la période des fêtes et du nouvel an est le pic des colis, les gens y attendent plusieurs envois à la fois, « la petite taxe » sur un colis attendu n'étonne donc personne, et vérifier chaque message séparément devient une tâche lourde. L'escroc sait que le pic signifie moins d'attention, pas plus.
+
+Ce que le ministère dit du canal est la partie pratique la plus importante de l'avertissement. Quand le canal reconnu pour payer les frais est le bureau de poste du quartier résidentiel, tout courriel demandant un paiement contrevient au canal, même s'il vient d'une adresse proche de l'officielle. La règle qui en découle n'est pas « vérifie le message » mais « connais le canal d'avance », et elle est plus facile à appliquer car elle ne demande aucune expérience technique.
+
+Un détail mérite d'être signalé : l'adresse de l'expéditeur peut être falsifiée, et le nom de domaine peut être proche à une lettre près. Vérifier l'adresse ne suffit donc pas ; ce qui suffit, c'est que l'utilisateur parte du site officiel ou d'un numéro de téléphone qu'il connaît, et non d'un lien contenu dans un message. C'est la différence entre vérifier l'expéditeur et vérifier la destination.
+
+La décision dont a besoin celui qui reçoit un tel message tient en cinq étapes. La première : ne pas ouvrir le lien et ouvrir soi-même l'application de livraison ou le site de la poste que l'on connaît. La deuxième : demander au bureau de poste de son quartier ou au transporteur par lequel on a acheté, car la question directe met fin au doute en une minute. La troisième : ne saisir le code de vérification sur aucune page atteinte depuis un message, et se rappeler que la banque ne demande pas le code sur une autre page. La quatrième : signaler le message, car le signalement construit les listes de blocage. La cinquième : si l'on a saisi ses données, appeler la banque immédiatement pour bloquer la carte et vérifier les opérations, en appelant et non en répondant au message.
+
+Le deuxième groupe oublié, c'est l'entité dont le nom est usurpé. Kuwait Post, les transporteurs et les sociétés de livraison locales voient leurs noms utilisés dans ces campagnes et n'ont généralement pas de moyen rapide de suivre chaque domaine similaire créé. Résultat : l'avertissement officiel devient le seul outil disponible, et plus il est clair et simple, plus il est utile, et plus il est général (« sois prudent »), moins il sert.
+
+Ce qui reste inconnu : combien de personnes ont réellement saisi leurs données, si un réseau vendant ces messages a été démantelé et si les opérateurs télécoms bloquent automatiquement les domaines similaires. Ce qui est établi : un ministère koweïtien a dit clairement que le courriel n'est pas un canal de paiement des frais, que le paiement se fait dans les bureaux de poste, et que les messages demandant autre chose ne viennent pas de lui.

@@ -1,0 +1,31 @@
+---
+title: "L'Australie le dit clairement : ceux qui paralysent ses commerces sont des criminels, pas un État, et cela change tout le plan"
+date: "2026-12-22"
+category: "Sécurité des entreprises"
+slug: "laustralie-le-dit-clairement-ceux-qui"
+summary: "Après des semaines de perturbations touchant des dizaines d'entreprises et d'institutions, l'Australie a tenu le mardi 22 décembre une réunion d'urgence de son Cabinet national, après laquelle la directrice générale de l'Australian Signals Directorate, Abigail Bradshaw, a déclaré que le pays ne faisait pas face à une cyberguerre étatique, que l'agence estimait que « presque tous les incidents cyber dans le domaine…"
+cover: "/assets/covers/laustralie-le-dit-clairement-ceux-qui.webp"
+tags: ["Technologie", "Sécurité des entreprises"]
+---
+
+Après des semaines de perturbations touchant des dizaines d'entreprises et d'institutions, l'Australie a tenu le mardi 22 décembre une réunion d'urgence de son Cabinet national, après laquelle la directrice générale de l'Australian Signals Directorate, Abigail Bradshaw, a déclaré que le pays ne faisait pas face à une cyberguerre étatique, que l'agence estimait que « presque tous les incidents cyber dans le domaine public » étaient causés par des « cybercriminels bien financés et compétents situés à divers endroits à l'étranger », et que la hausse n'était « pas une stratégie délibérée de cibler l'Australie », selon SBS le jour même.
+
+L'idée qui mérite une pause : cette qualification n'est pas un détail diplomatique, elle décide de ce que l'État doit faire. Une attaque attribuée à un État se gère par la dissuasion, la politique étrangère et les sanctions ; une attaque criminelle par la résilience, la prévention de la fraude et la protection des consommateurs. Changer l'étiquette change qui doit bouger : non le ministère des Affaires étrangères, mais le régulateur, les banques et le commerce.
+
+La condition technique qui a porté l'effet jusqu'aux rayons est que le commerce moderne repose sur un système qui relie commandes, stocks, livraison et paiement. Quand une entreprise comme Woolworths met hors ligne une partie de ses opérations, ce n'est pas un service numérique qui disparaît : le travail passe au papier et au téléphone, le réapprovisionnement ralentit et les rayons se vident. Selon SBS, Woolworths a dit que la restauration prendrait des semaines, après avoir suspendu l'achat en ligne et la livraison pour le reste de l'année.
+
+Le groupe qui se croit hors liste, c'est le petit commerce et l'institution locale. Le message aux Australiens ne visait pas les grands groupes : achetez ce dont vous avez besoin, pas besoin de stocker, comme l'a dit la coordinatrice nationale de cybersécurité, Michelle McGuinness, selon l'ABC. Mais le vrai danger pour les petites organisations n'apparaît pas le jour de l'incident, mais le mois suivant, quand les données volées à une grande entreprise servent à usurper un fournisseur ou la voix d'un dirigeant.
+
+Le second groupe à regarder est le client. Le ministre de l'Intérieur, Tony Burke, a averti que les données volées pourraient alimenter une « seconde vague » d'attaques, que les criminels utilisent des voix générées par IA pour imiter des personnes de confiance et convaincre la victime de livrer des informations, et qu'on peut bâtir le meilleur pare-feu numérique mais qu'il faut aussi le « pare-feu humain », a rapporté SBS. Le pire qui attend les gens n'est donc pas un site en panne, mais un appel qui ressemble à celui de la banque.
+
+Le chiffre qui explique la politisation : l'Australian Signals Directorate a enregistré 1 089 signalements d'incidents internes depuis le 1er juillet, contre 639 sur la même période l'an dernier, selon l'ABC. Soit une hausse d'environ soixante-dix pour cent en un an, plus rapide que ce qu'une agence peut recruter et former.
+
+La distinction tracée par Bradshaw entre les attaques en Europe attribuées par leurs gouvernements à des États et la situation australienne n'est pas un détail technique : elle décide qui paie. Une attaque attribuée à un État devient un dossier politique et peut-être un autre dossier d'assurance, tandis qu'une attaque criminelle est traitée comme un risque opérationnel ordinaire que le contrat doit couvrir, ce qui met le commerce face aux assureurs une fois l'actualité retombée.
+
+La décision d'un responsable public tient en trois points. D'abord bâtir la réponse sur ce qui se passe après la fuite plutôt que sur l'auteur, car les criminels sont souvent hors juridiction et un dossier clos par une arrestation est rare. Ensuite traiter une fuite comme une fraude à venir : prévenir banques et opérateurs avant que les faux appels ne commencent. Enfin dire aux gens ce qu'ils peuvent faire : des clés d'accès plutôt que des mots de passe, la vérification de toute demande inattendue par un numéro connu, et des mises à jour installées plutôt que reportées.
+
+La seconde décision revient à un responsable informatique d'une entreprise moyenne et elle est plus simple qu'il n'y paraît : savoir quels systèmes anciens ne reçoivent plus de mises à jour et planifier leur retrait, car ce sont les portes habituelles ; et supposer que ses données peuvent être chez un tiers qu'il n'a pas choisi, distributeur ou prestataire, car c'est ce qui se répète dans les incidents récents.
+
+Une note sur la performance du gouvernement : le premier ministre Anthony Albanese a dit qu'un ministère de la cybersécurité distinct n'était pas nécessaire et que l'arrangement actuel sous le ministre de l'Intérieur était correct, selon l'ABC. C'est une décision administrative légitime, mais elle signifie que la coordination entre États et commerce doit fonctionner sans ministère pour l'imposer, une épreuve plus dure qu'un communiqué.
+
+Reste ce qu'on ignore : quels groupes exactement, combien d'entreprises ont réellement perdu des données et combien ont seulement subi une interruption, et si la restauration arrivera avant Noël. Ce qui est établi : l'Australie a déclaré le 22 décembre que la vague était l'œuvre de criminels et non d'un État, plus de cinquante entreprises et institutions ont été touchées, Woolworths a suspendu l'achat en ligne pour le reste de l'année et les signalements ont presque doublé par rapport à l'an dernier.

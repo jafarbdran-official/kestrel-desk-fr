@@ -1,0 +1,41 @@
+---
+title: "Bunnings et soixante-dix mille dossiers : deux incidents, deux systèmes, une seule cause racine"
+date: "2026-12-19"
+category: "Fuites de données"
+slug: "bunnings-et-soixante-dix-mille-dossiers-deux-incidents"
+summary: "Le 18 décembre, la chaîne de distribution Bunnings a publié une page d'information pour ses clients et fournisseurs indiquant qu'elle avait identifié le 9 décembre un accès non autorisé aux dossiers d'environ soixante-dix mille clients et fournisseurs, que cet accès est passé par une faille système touchant les comptes sur ses sites australiens et néo-zélandais, ses applications Retail et PowerPass et des systèmes…"
+cover: "/assets/covers/bunnings-et-soixante-dix-mille-dossiers-deux-incidents.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+Le 18 décembre, la chaîne de distribution Bunnings a publié une page d'information pour ses clients et fournisseurs indiquant qu'elle avait identifié le 9 décembre un accès non autorisé aux dossiers d'environ soixante-dix mille clients et fournisseurs, que cet accès est passé par une faille système touchant les comptes sur ses sites australiens et néo-zélandais, ses applications Retail et PowerPass et des systèmes fournisseurs limités, selon le site néo-zélandais Stuff, qui l'a rapporté la veille.
+
+La phrase sur laquelle il faut s'arrêter n'est pas le nombre mais ce qui suit : l'entreprise a indiqué que son enquête avait ensuite identifié « un accès non autorisé supplémentaire à des informations clients sur nos plateformes de commerce en ligne », c'est-à-dire ses sites, applications et Bunnings Marketplace, et que les deux incidents « concernent des systèmes différents mais sont liés par la même cause racine ». C'est une formulation précise et elle doit être lue lentement, car elle signifie que ce qui a été touché n'est pas une application mais quelque chose de partagé entre deux.
+
+La différence entre les deux incidents n'est pas un détail administratif. Le premier concerne des dossiers de comptes ; le second des informations clients sur des plateformes qui traitent des commandes. Le premier a un nombre publié ; le second n'en a aucun dans la déclaration. Qui lit l'histoire comme « soixante-dix mille dossiers » lit la moitié de l'incident, car la seconde moitié concerne des gens qui ont réellement acheté quelque chose, et leur nombre n'a pas été divulgué.
+
+L'entreprise a indiqué que ce qui a été consulté était des noms, adresses, adresses électroniques, numéros de téléphone et informations de commande, et que ce qui n'a pas été consulté était les mots de passe, dates de naissance et données de cartes. Cette phrase est techniquement vraie et pratiquement trompeuse si on la lit comme une rassurance. Qui détient votre nom, adresse, courriel et téléphone et sait ce que vous avez acheté et quand détient tout ce qu'il faut pour un message d'hameçonnage convaincant, car un message convaincant n'a pas besoin de votre mot de passe ; il doit sembler venir d'un magasin que vous connaissez.
+
+C'est pourquoi la partie la plus importante de la déclaration semble administrative : Bunnings a nommé les domaines officiels d'où part son courrier et a demandé aux clients de transférer les messages suspects à une adresse de vérification dédiée. Cette mesure est un aveu implicite que le risque suivant n'est pas de l'argent pris sur une carte mais l'usurpation du distributeur. Une entreprise qui sait que ses données sont dehors sait que leur premier usage se fera en son propre nom.
+
+La condition technique qui a rendu les deux incidents possibles est l'accès à la couche des comptes. La faille, telle que l'entreprise l'a décrite, touchait des « comptes » sur plusieurs sites et applications, non une page d'un site. D'où la phrase « même cause racine » : le système qui décide qui entre et qui voit quoi est le système partagé, et quand il est touché, toute interface qui en dépend est touchée, même si le client voit des sites séparés.
+
+La décision dont un responsable de la sécurité dans une entreprise de commerce en ligne a besoin n'est pas de corriger la page touchée. Le correctif règle le premier incident et laisse la seconde question : quelle chose partagée a permis qu'une seule faille ouvre deux systèmes ? La réponse est souvent l'une de trois : une couche d'authentification centrale, un service d'intégration entre systèmes ou un compte de service ayant autorité sur les deux. Chacune exige une action différente, et aucune ne se trouve en lisant du code plutôt qu'en inventoriant les connexions.
+
+La deuxième décision est le confinement. L'entreprise a indiqué avoir « restreint l'accès à certains systèmes, en priorisant la sécurité sur la disponibilité du service », renforcé la surveillance et revu les accès aux systèmes. Cette phrase doit se lire comme un indicateur de la taille de ce qui n'est pas dit : restreindre l'accès à des systèmes internes en pleine saison d'achats a un coût d'exploitation, et une entreprise ne l'assume que si elle juge le risque plus grand.
+
+La troisième décision est la notification. L'entreprise a indiqué avoir informé les régulateurs en Australie et en Nouvelle-Zélande et contacté les personnes concernées. C'est la partie qui compte le plus pour un client, plus que la déclaration : un message est-il arrivé ou non. Qui n'a pas reçu de message n'est pas forcément hors de l'incident ; il peut être dans la seconde moitié qui n'a pas de nombre.
+
+Un contexte régional fait de cet incident une partie d'un schéma. Selon Stuff, Woolworths avait confirmé que ses services d'achat en ligne ne reviendraient pas avant le nouvel an, et avait obtenu en Australie une ordonnance judiciaire urgente après des affirmations selon lesquelles des données volées appartenant à des millions de clients avaient été publiées en ligne, affirmations que l'entreprise a dites non vérifiées. Le site ajoute que SkyCity et Crown Law traitaient des incidents séparés, et que le Centre national de cybersécurité néo-zélandais a signalé environ 1 700 incidents entre juillet et septembre, environ 600 de plus qu'au trimestre précédent.
+
+Ce dernier chiffre est le plus important de tout le contexte. Une entreprise signale soixante-dix mille, une autre attend un tribunal, et un centre national dit que les incidents signalés ont presque doublé en un seul trimestre : ce qui paraît dans l'actualité fait partie d'un mouvement plus large. Qui suit un incident lit un cas ; qui suit les chiffres nationaux lit une tendance.
+
+Le groupe qui croit être hors du décompte est le fournisseur. La déclaration de Bunnings mentionne explicitement des « systèmes fournisseurs limités », ce qui signifie qu'une petite entreprise vendant au distributeur peut figurer parmi les dossiers sans le savoir, et que ses données commerciales peuvent faire partie de l'incident. Les fournisseurs ne sont généralement pas informés comme les clients, car l'information du consommateur est encadrée par la loi tandis que l'information d'une entreprise dépend du contrat.
+
+Le moment mérite une pause. L'annonce est venue neuf jours après la première détection, à la mi-décembre, au pic de la saison d'achats. Le moment n'est pas un détail journalistique : une entreprise qui annonce au pic de la saison sait que l'annonce elle-même lui coûte de l'argent, et qu'un report en janvier serait moins cher. Choisir d'annoncer maintenant, tout en restreignant l'accès à des systèmes internes, est la partie qui mérite d'être portée à son crédit.
+
+Ce qui reste inconnu doit être dit : combien de personnes le second incident a couvertes, si des données de fournisseurs ont réellement fuité, qui est derrière la faille, et s'il s'agissait d'une exploitation automatisée large ou d'un ciblage. Ce qui est établi, c'est soixante-dix mille dossiers dans un premier incident, un second incident sans nombre, une même cause racine qui les lie, des mesures de confinement au pic de la saison, et une déclaration qui donne aux clients ce dont ils ont vraiment besoin : savoir reconnaître qu'un message arrivant au nom du distributeur ne vient pas de lui.
+
+Plus sur ce site : Quest Diagnostics et 2,45 millions, la campagne iranienne contre les experts et les 22 failles de la CISA.
+
+Aussi en arabe : النسخة العربية · et en anglais : English version.

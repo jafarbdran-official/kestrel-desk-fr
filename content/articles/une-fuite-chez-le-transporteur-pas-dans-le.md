@@ -1,0 +1,31 @@
+---
+title: "Une fuite chez le transporteur, pas dans le portefeuille : ce que signifient les adresses des détenteurs de cryptomonnaies"
+date: "2026-12-15"
+category: "Fuites de données"
+slug: "une-fuite-chez-le-transporteur-pas-dans-le"
+summary: "Le 14 décembre, Decrypt a rapporté que le fabricant de portefeuilles matériels Trezor avait révélé 114 133 clients supplémentaires touchés par des fuites de données impliquant son partenaire d'expédition Skladon, et que parmi les enregistrements fuités figurent des commandes anciennes remontant à 2021."
+cover: "/assets/covers/une-fuite-chez-le-transporteur-pas-dans-le.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+Le 14 décembre, Decrypt a rapporté que le fabricant de portefeuilles matériels Trezor avait révélé 114 133 clients supplémentaires touchés par des fuites de données impliquant son partenaire d'expédition Skladon, et que parmi les enregistrements fuités figurent des commandes anciennes remontant à 2021. DataDaily a rapporté que la fuite chez le transporteur avait exposé 114 133 clients de plus, la plupart issus de commandes passées il y a des années.
+
+L'histoire paraît petite à côté de fuites comptées en millions, mais son genre est plus dangereux que sa taille. Un portefeuille matériel existe pour une raison : garder la clé sur un appareil qui ne touche jamais internet, afin que personne ne puisse la voler à distance. Ce choix est solide et il fonctionne. Mais il protège la clé, pas son propriétaire, ni son adresse, ni le fait qu'il a un jour acheté un portefeuille. Ce dernier fait est resté dans le système d'un transporteur, pas chez le fabricant.
+
+La condition technique qui le permet est que les données de commande ne meurent pas à la livraison. Un transporteur conserve l'enregistrement pour des raisons légitimes : retours, garantie, réclamations, comptabilité. L'enregistrement a besoin d'un nom, d'une adresse et parfois d'un téléphone, et il est gardé des années parce que personne ne décide de l'effacer. Résultat : quiconque a acheté un portefeuille il y a quatre ans reste dans la base d'un tiers, et peut ignorer que ce tiers existe.
+
+Les personnes exposées ne sont pas tous les détenteurs de cryptomonnaies, mais ceux qui les gardent eux-mêmes, et ce sont précisément ceux qui choisissent des portefeuilles matériels. Cela crée un risque que le conseil de sécurité habituel ne couvre pas : ni vol à distance, ni hameçonnage bancaire, mais quelqu'un qui sait qu'un logement précis contient un appareil qui vaut la peine d'être demandé. Les messages qui arrivent après une telle fuite ne sont pas toujours « mettez à jour vos données ». Cela peut être un appel, une visite ou une menace directe.
+
+Une autre couche de risque n'apparaît pas dans les avis : le courriel. L'enregistrement chez le transporteur contient généralement l'adresse utilisée pour la commande, parfois dédiée à cet usage. Une fois fuitée, il devient facile d'envoyer un message qui semble venir du fabricant à l'adresse que le client associe déjà à son achat : l'hameçonnage convainc non parce qu'il est habile mais parce qu'il arrive par le bon canal.
+
+La décision pour le fabricant ne porte pas sur les mots de passe mais sur ce qu'il remet à d'autres. Premièrement, les données envoyées au transporteur devraient être réduites à ce qu'exige la livraison, le nom étant séparé du numéro de commande quand c'est possible. Deuxièmement, le contrat devrait inclure un droit à l'effacement : durée de conservation fixe, obligation d'effacer ensuite et preuve de cet effacement. Troisièmement, le groupe touché doit être informé du type réel de risque et non d'une formule générique sur un « hameçonnage possible », car un avertissement qui ne mentionne pas le risque physique n'aide pas ceux qui en ont besoin.
+
+Une note sur la divulgation est justifiée, car c'est la deuxième ou troisième fuite touchant la même entreprise. Une société dont les incidents se répètent chez ses prestataires doit expliquer non seulement ce qui s'est passé cette fois mais pourquoi d'anciennes données se trouvaient encore chez un prestataire avec lequel elle ne travaille plus de la même façon. La répétition rend la question légitime : est-ce un nouvel incident, ou ce qui remonte aujourd'hui fait-il partie d'un ancien dont l'ampleur n'a jamais été entièrement délimitée la première fois.
+
+Une question sur le prestataire peut s'ajouter. Un transporteur qui travaille pour plusieurs clients devient une base de données partagée, et lorsqu'il est compromis il expose non pas un client mais plusieurs à la fois. Le dommage ne se mesure donc pas aux enregistrements de l'entreprise qui annonce l'incident mais au nombre d'entreprises dont les données étaient dans le même système, et la question pour quiconque expédie des produits sensibles est de savoir combien d'autres clients utilisent ce prestataire, et si tous ont été informés.
+
+Ce qu'une personne doit faire est pratique et limité. Premièrement, considérer que nom et adresse sont connus de celui qui a lu le fichier, et traiter tout contact mentionnant sa commande ou son appareil comme non vérifié jusqu'à preuve du contraire. Deuxièmement, examiner ce qui relie son adresse au fait qu'elle détient des actifs numériques, comme un courriel dédié ou un pseudonyme sur les commandes. Troisièmement, savoir que la protection technique de la clé ne remplace pas la protection des informations qui la concernent, et que le pire dans ce type de fuite n'est pas l'argent mais la vie privée.
+
+Ce qui n'est pas connu doit être dit : l'entreprise n'a pas révélé comment les données du transporteur ont été atteintes, combien de temps l'accès a duré, si les enregistrements ont été proposés à la vente, ni combien de personnes distinctes se cachent derrière le chiffre, car le nombre compte des enregistrements et non des personnes, et une personne peut avoir plusieurs commandes. Ce qui est établi, c'est que d'anciennes données de commande sont restées chez un tiers, que 114 133 clients de plus sont dans la même situation, et que la chaîne de sécurité ne s'arrête pas à l'appareil qui garde la clé mais à la dernière partie qui connaît l'adresse de celui qui la garde.
+
+Traduction automatique, non relue par un éditeur. La version arabe fait foi.

@@ -1,0 +1,37 @@
+---
+title: "L'Égypte active sa loi de protection des données : votre droit en 6 jours ouvrables, et son prix peut atteindre 20 000 livres"
+date: "2026-12-20"
+category: "Vie privée"
+slug: "legypte-active-sa-loi-de-protection-des"
+summary: "Le 1er novembre 2026, le délai de l'année transitoire a expiré en Égypte, et la loi de protection des données personnelles n° 151 de 2020 ainsi que son règlement d'application pris par la décision 816 de 2025 sont pleinement en vigueur, selon une analyse du cabinet international A&O Shearman publiée le 18 novembre et un résumé du site DataGuidance du 2 du même mois."
+cover: "/assets/covers/legypte-active-sa-loi-de-protection-des.webp"
+tags: ["Technologie", "Vie privée"]
+---
+
+Le 1er novembre 2026, le délai de l'année transitoire a expiré en Égypte, et la loi de protection des données personnelles n° 151 de 2020 ainsi que son règlement d'application pris par la décision 816 de 2025 sont pleinement en vigueur, selon une analyse du cabinet international A&O Shearman publiée le 18 novembre et un résumé du site DataGuidance du 2 du même mois. L'autorité de contrôle est le Centre de protection des données personnelles créé par la loi.
+
+L'idée que le lecteur doit comprendre avant tout détail est que cette loi ne s'adresse pas qu'aux entreprises : elle donne à l'individu des droits avec des délais et des prix. Selon l'analyse, l'utilisateur a le droit d'être informé, le droit d'accéder à ses données, le droit de limiter le traitement, le droit de retirer son consentement, le droit d'opposition, le droit de rectification, le droit à l'effacement et le droit d'être informé en cas de fuite. Et l'entité à laquelle la demande s'adresse doit répondre dans un délai de six jours ouvrables.
+
+La condition technique qui rend ce droit pratique ou théorique est le registre. Le droit d'accès à « mes données » ne s'exécute que si l'entité sait ce qu'elle conserve, où et sur quelle base légale. La loi impose sept principes, dont la limitation des finalités, la minimisation des données, leur exactitude et la limitation de la durée de conservation, et ces principes ne sont pas de la philosophie : ce sont eux qui rendent possible une réponse en six jours. L'entité qui n'a pas de registre des activités de traitement ne pourra pas répondre dans le délai, et son premier manquement sera administratif avant d'être lié à la sécurité.
+
+Un détail de la loi peut sembler secondaire et c'est le plus important pour l'Égyptien ordinaire : les exceptions. La loi ne s'applique pas au traitement à des fins personnelles, ni aux statistiques officielles, ni aux fins journalistiques, ni aux données des registres de police, des enquêtes et des procédures judiciaires, ni aux données des services de sécurité nationale, ni à la Banque centrale d'Égypte et aux entités soumises à sa surveillance et à son contrôle, à l'exception des sociétés de transfert d'argent et des bureaux de change.
+
+La dernière exception mérite qu'on s'y arrête, car elle réordonne qui se croit protégé. Qui dit « mes données sont à la banque, et la banque est surveillée » a raison sur le second point et tort sur le premier : la Banque centrale et les entités qui en dépendent sont hors du champ de cette loi, mais les sociétés de transfert d'argent et les bureaux de change y sont. Les transferts qui passent par une société de transfert ou un bureau de change portent donc des données de personnes ayant des droits au titre de la loi, alors que la banque où elles déposent leur argent n'entre pas dans ce cadre. Une différence fine, mais qui détermine auprès de quelle entité on peut se plaindre.
+
+La loi impose aussi une licence. Selon l'analyse, les « utilisateurs de données », responsables comme sous-traitants, doivent obtenir une licence ou une autorisation du Centre, et la demande comprend des informations qui démontrent la conformité. Des licences particulières existent pour certaines activités : traitement de données sensibles, transfert hors frontières, marketing électronique direct et vidéosurveillance dans les lieux publics. Et le responsable ou sous-traitant hors d'Égypte sans succursale sur place doit désigner un représentant agréé.
+
+Le transfert hors frontières est le point qui touche toute entreprise utilisant un service cloud étranger. Le transfert n'est permis qu'avec licence ou autorisation, avec le consentement de la personne concernée et avec un pays de destination reconnu par le Centre comme assurant une protection adéquate, selon une liste blanche publiée. Cela signifie que l'entreprise égyptienne qui conserve les données de ses clients sur un serveur en Europe ou aux États-Unis a besoin d'une base légale pour chaque transfert, et pas seulement d'un contrat.
+
+Une autre clause concerne quiconque achète un service à une entreprise étrangère : les entités étrangères sans établissement en Égypte doivent désigner un représentant agréé par le Centre. L'entreprise qui vend un service cloud à des Égyptiens sans bureau au Caire doit donc avoir quelqu'un pour la représenter devant le régulateur.
+
+La décision dont le citoyen égyptien a besoin tient en quatre étapes. La première : savoir qui est l'« utilisateur de données » auquel on s'adresse : une entreprise, un magasin, un cabinet ou une application. La deuxième : envoyer sa demande par écrit et conserver la date d'envoi, car le délai part de la demande, non de la plainte. La troisième : demander le prix avant de demander, car le service n'est pas gratuit : selon l'analyse, le Centre fixe les redevances avec un plafond de 20 000 livres égyptiennes. La quatrième : s'adresser au Centre en cas d'absence de réponse, et non à l'entité elle-même.
+
+La décision dont un responsable d'entreprise opérant en Égypte a besoin est plus difficile, car les délais sont courts. D'abord, déterminer quelles données il conserve et sur quelle base légale, et l'écrire dans un registre. Ensuite, obtenir la licence adéquate avant qu'on la lui demande. Puis désigner un délégué à la protection des données enregistré auprès du Centre, car la loi l'exige et classe ces délégués en trois catégories. Enfin, revoir chaque transfert de données hors d'Égypte, car le transfert sans licence est un manquement en soi.
+
+Le groupe qui se croit hors du calcul est la petite entreprise qui dit ne pas collecter de « données sensibles ». La loi définit les données personnelles plus largement que beaucoup ne l'imaginent : le nom, la voix, l'image, le numéro d'identité, l'identifiant électronique et tout ce qui permet d'identifier une personne directement ou en le reliant à d'autres données. Un magasin en ligne qui conserve noms, adresses et numéros de téléphone entre dans le champ, même s'il ne conserve pas un seul numéro de carte.
+
+Ce qui reste inconnu : comment le Centre appliquera les amendes la première année, si la priorité ira aux grandes entreprises comme l'attendent les analystes, quels pays figureront sur la liste blanche des transferts, et comment les opérateurs télécoms et les entreprises de livraison traiteront des millions de demandes. Ce qui est établi, c'est que le délai a expiré le 1er novembre, que le citoyen a des droits avec des dates, que leur prix se paie, et que peut se tromper celui qui croit ses données protégées parce qu'elles sont dans une banque.
+
+Plus sur ce site : Sham Cash et la licence, l'amende contre Fnac Darty et l'amende au conseil de santé écossais.
+
+Aussi en arabe : النسخة العربية.

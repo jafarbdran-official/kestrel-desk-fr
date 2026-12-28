@@ -1,0 +1,33 @@
+---
+title: "Trois millions d avis : la fuite n est pas passée que par le système de l hôpital, et les victimes ne sont pas que des patients"
+date: "2026-12-20"
+category: "Fuites de données"
+slug: "trois-millions-d-avis-la-fuite-n-est-pas-passee-que"
+summary: "Le 18 décembre, le réseau de santé Ohio Health a annoncé l'envoi d'avis à près de trois millions de personnes, dont des patients, des médecins et des praticiens, après que leurs informations personnelles ont été consultées et copiées entre le 20 et le 24 juillet dernier, selon le communiqué du réseau sur son site d'information et un article du journal Columbus Dispatch du même jour."
+cover: "/assets/covers/trois-millions-d-avis-la-fuite-n-est-pas-passee-que.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+La phrase qui mérite attention dans le communiqué n'est pas le chiffre mais le lieu de l'intrusion : le réseau a indiqué que la personne non autorisée a accédé à « certains systèmes d'Ohio Health, ainsi qu'à des systèmes d'un partenaire commercial ». Le chemin n'est donc pas passé que par le système de l'hôpital, mais par celui d'une partie avec laquelle le réseau a un contrat, ce que le secteur de la santé appelle « partenaire commercial », et qui comprend d'ordinaire des prestataires de facturation, d'analyses, de laboratoire et d'hébergement.
+
+Cela signifie que la limite de sécurité dans le secteur de la santé n'est pas le mur de l'hôpital. Les données sortent du système de l'hôpital vers des systèmes de partenaires pour remplir des fonctions nécessaires, et chaque partenaire a un compte, et chaque compte est un chemin. Quand une institution annonce que l'intrusion a inclus un partenaire, elle dit implicitement que la question « sommes-nous compromis ? » ne suffit pas, mais « quels partenaires ont un droit d'accès à quoi ? ».
+
+Le deuxième groupe qui croit être hors de la liste est le médecin lui-même. L'avis va aux patients, aux médecins et aux praticiens, et les données qui ont pu être exposées comprennent nom, date de naissance, numéro de sécurité sociale, nom du soignant et numéro de dossier médical, et dans certains cas d'autres informations cliniques. La personne dont le numéro a été volé n'est donc pas seulement le patient, mais le médecin dont le numéro professionnel donne le pouvoir de prescrire et de consulter.
+
+Ce point mérite le détail, car il crée un type de risque qui n'apparaît pas dans les avis de fuite habituels. Usurper l'identité d'un médecin ouvre des portes que celle d'un patient n'ouvre pas : demander des ordonnances, consulter des dossiers, signer des rapports. Le numéro professionnel n'est pas un secret, mais le numéro de sécurité sociale avec le numéro de licence et les coordonnées construisent une identité suffisante pour une demande que personne ne vérifie avec soin.
+
+La chronologie décrit le véritable goulot d'étranglement des incidents du secteur de la santé. Selon le communiqué, le réseau a détecté une activité suspecte le 22 juillet, a lancé une enquête avec une société de criminalistique indépendante et averti les autorités, l'enquête a conclu que l'accès et la copie avaient eu lieu entre le 20 et le 24 juillet, et le 2 novembre le réseau a confirmé que des données personnelles étaient touchées, puis a commencé à notifier. Le chemin de la découverte à l'avis a donc duré environ cinq mois.
+
+Le réseau a donné de ce délai une explication qui doit être lue telle quelle : déterminer qui était touché et quelles informations étaient concernées « a exigé un examen long et gourmand en main-d'œuvre ». C'est une description juste dans le secteur de la santé, où les dossiers sont répartis entre systèmes, partenaires et formats différents. Mais cela signifie aussi que l'avis n'arrive qu'une fois l'examen terminé, et que le patient passe les cinq premiers mois de l'incident sans information, alors que c'est lui qui en a le plus besoin.
+
+La décision dont un patient touché a besoin ne diffère pas beaucoup d'incidents similaires, mais prend ici un poids particulier. D'abord, examiner les relevés de remboursement de l'assurance à la recherche d'un acte qu'il n'a pas demandé, car c'est le seul indice d'une usurpation médicale. Ensuite, demander un relevé du dossier médical au soignant, car le dossier qui contient une visite qui n'a pas eu lieu est la trace la plus claire. Puis geler le crédit et ne pas se contenter de le surveiller. Enfin, se méfier de tout appel qui cite des détails exacts sur le cabinet ou le médecin, car ces détails sont ce qui le rend convaincant.
+
+La décision dont un responsable de la sécurité d'une institution de santé a besoin commence par une liste et non par la technique. La première priorité est d'inventorier chaque partenaire commercial qui a un droit d'accès aux données des patients, et pas seulement ceux avec lesquels un contrat a été signé récemment. La deuxième, de déterminer le type d'accès : lecture ou écriture, permanent ou temporaire. La troisième, que le contrat comporte une clause obligeant le partenaire à signaler tout incident dans un délai déterminé, car le retard de signalement devient un retard d'avis aux patients. La quatrième, d'éprouver la capacité de l'institution à répondre en quelques heures à une seule question : quelles données de patients chaque partenaire conserve-t-il, et où.
+
+Une question mérite d'être posée au réseau : le contrat du partenaire commercial a-t-il changé après l'incident, ou le changement n'a-t-il porté que sur les systèmes ? Si le contrat n'a pas changé, le même maillon tient toujours. Et il y a une leçon sur le langage. Le communiqué dit que le réseau ne voit « aucune preuve » d'usage abusif des informations, ce qui est exact et ne dit pas grand-chose : l'absence de preuve en décembre ne nie pas l'usage en août. La règle pratique est que « aucune preuve d'usage abusif » signifie que l'institution n'a rien détecté, non que rien ne s'est produit, et que la valeur de la phrase est administrative plus que sécuritaire.
+
+Ce qui reste inconnu : quel partenaire commercial exactement, combien de médecins par rapport aux patients dans les trois millions, et si les données ont été utilisées. Ce qui est établi, c'est qu'une intrusion a duré des jours en juillet, que la confirmation est venue en novembre, que l'avis date de décembre, que les données comprenaient des numéros de sécurité sociale et des dossiers médicaux de médecins et de patients, et que la limite que l'institution croyait être son mur était en réalité un contrat.
+
+Plus sur ce site : les 86 565 compteurs, la fuite de Montbell et l'amende au conseil de santé écossais.
+
+Aussi en arabe : النسخة العربية.

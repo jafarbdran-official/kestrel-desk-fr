@@ -1,0 +1,29 @@
+---
+title: "Microsoft publie un correctif d'urgence pour une nouvelle faille IIS exploitée dans la nature, deux jours après sa mise à jour mensuelle"
+date: "2026-12-13"
+category: "Vulnérabilités"
+slug: "microsoft-publie-un-correctif-d-urgence-pour-une"
+summary: "Microsoft a publié des mises à jour de sécurité d'urgence hors de son cycle mensuel pour corriger une nouvelle faille critique dans Internet Information Services (IIS), le logiciel de serveur web que Windows et Windows Server utilisent pour héberger des sites, des applications et des services."
+cover: "/assets/covers/microsoft-publie-un-correctif-d-urgence-pour-une.webp"
+tags: ["Technologie", "Vulnérabilités"]
+---
+
+Microsoft a publié des mises à jour de sécurité d'urgence hors de son cycle mensuel pour corriger une nouvelle faille critique dans Internet Information Services (IIS), le logiciel de serveur web que Windows et Windows Server utilisent pour héberger des sites, des applications et des services. La faille est référencée CVE-2026-105519 ; l'entreprise dit être « au courant d'une exploitation active » et la classe critique.
+
+Selon la configuration, un attaquant pourrait contourner des restrictions d'accès, atteindre des informations sensibles et des fonctionnalités protégées, provoquer des conditions de déni de service ou exécuter du code à distance. Cette liste est la différence entre une faille qui divulgue des informations et une qui ouvre un serveur entier. Le centre de réponse de sécurité de Microsoft a déclaré dans une publication sur X que l'entreprise « classe cette vulnérabilité comme critique et nous sommes au courant d'une exploitation active », et a vivement recommandé d'installer la mise à jour rapidement, en commençant par les serveurs IIS exposés à internet et les systèmes hébergeant des applications sensibles ou critiques.
+
+La partie la plus importante de cet incident est son origine. Un porte-parole de Microsoft a indiqué que la faille avait été identifiée « lors de notre enquête sur CVE-2026-142748 », la vulnérabilité connue sous le nom de NemesIIS, corrigée le 8 décembre dans la mise à jour mensuelle. Le porte-parole a ajouté : « Nous avons identifié une vulnérabilité distincte affectant Internet Information Services (IIS). Nous avons accéléré le développement et la publication d'une mise à jour de sécurité hors cycle pour traiter ce problème et aider à protéger les clients. » Les deux failles ne sont pas identiques, mais elles se situent au même endroit : la couche ASP.NET au-dessus d'IIS qui gère l'authentification des utilisateurs et les restrictions d'accès.
+
+Microsoft n'a pas précisé quand l'exploitation a été détectée pour la première fois, qui en est à l'origine, ni où la faille avait été divulguée publiquement auparavant. Les premières consignes de la mise à jour d'urgence mentionnaient aussi des détections de l'antivirus Microsoft Defender liées à NemesIIS, ce qui soulève des questions sur le lien exact entre les deux failles, questions non tranchées publiquement.
+
+Il existe un contexte institutionnel qui aide les administrateurs. L'agence américaine de cybersécurité et de sécurité des infrastructures a ajouté la faille antérieure, CVE-2026-142748, à son catalogue des vulnérabilités exploitées connues le 9 décembre, et publié une consigne urgente d'appliquer les mises à jour .NET Framework du 8 décembre et de redémarrer les systèmes concernés, en priorisant les serveurs IIS exposés à internet. Pour ceux qui ne peuvent pas corriger immédiatement, elle recommande de restreindre l'accès à ces serveurs par des règles de pare-feu applicatif, en avertissant explicitement que ces règles sont un contrôle compensatoire temporaire et ne remplacent pas le correctif. La partie la plus importante de cette consigne vient après l'installation : renouveler les clés machine ASP.NET puis redémarrer IIS ou l'hôte, car la faille touche le pipeline de compilation ASP.NET sous-jacent, donc toute application ou framework tiers qui en dépend.
+
+En pratique, la priorité est claire : quiconque exploite un serveur IIS avec une application utilisant l'authentification par formulaires et des règles d'accès fondées sur la configuration devrait installer la mise à jour d'urgence avant la fin de la semaine, et supposer que le serveur a été exploité s'il était exposé à internet et non corrigé. Cette supposition n'est pas du pessimisme mais une précaution peu coûteuse : renouveler les clés, examiner les comptes récemment créés et vérifier les fichiers modifiés dans les chemins de l'application.
+
+Ce qui mérite attention, c'est la séquence elle-même : un correctif mensuel le 8 décembre, puis une seconde faille trouvée pendant l'enquête sur la première, puis une mise à jour d'urgence le 10 décembre. Cette séquence explique pourquoi le correctif périodique ne suffit pas, et pourquoi toute équipe technique a besoin d'un plan de réaction rapide et pas seulement d'un calendrier de correctifs. Un adversaire n'attend pas le deuxième mardi du mois.
+
+Pour qui n'a pas d'équipe technique, le chemin le plus court est de poser trois questions à son hébergeur : mon serveur exécute-t-il IIS, la mise à jour du 10 décembre a-t-elle été installée, et l'application utilise-t-elle l'authentification par formulaires et des règles d'accès fondées sur la configuration ?
+
+Au sens large, le plus grand dommage dans ces cas vient du retard de correctif dans les petites et moyennes organisations, qui supposent que leurs serveurs valent moins. Une faille ne distingue pas entre le site d'une grande entreprise et celui d'un cabinet, et la vraie différence est que la première a une équipe qui lit les avertissements tandis que la seconde l'apprend quand son site cesse de fonctionner.
+
+Traduction automatique de l'original ; non relue par un rédacteur humain. L'édition en arabe est la version de référence.

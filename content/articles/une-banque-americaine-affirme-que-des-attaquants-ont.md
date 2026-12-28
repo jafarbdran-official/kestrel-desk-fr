@@ -1,0 +1,33 @@
+---
+title: "Une banque américaine affirme que des attaquants ont volé les numéros de sécurité sociale de clients après s'être fait passer pour des salariés, puis ont exigé de l'argent"
+date: "2026-12-13"
+category: "Fuites de données"
+slug: "une-banque-americaine-affirme-que-des-attaquants-ont"
+summary: "International Bancshares Corporation, maison mère d'International Bank of Commerce, a indiqué que des pirates ont volé des numéros de sécurité sociale et des données de comptes d'un grand nombre de ses clients, et que l'incident a été découvert le 26 novembre après qu'un acteur malveillant a contacté l'entreprise en affirmant détenir ces données et en exigeant de l'argent contre leur non-publication."
+cover: "/assets/covers/une-banque-americaine-affirme-que-des-attaquants-ont.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+International Bancshares Corporation, maison mère d'International Bank of Commerce, a indiqué que des pirates ont volé des numéros de sécurité sociale et des données de comptes d'un grand nombre de ses clients, et que l'incident a été découvert le 26 novembre après qu'un acteur malveillant a contacté l'entreprise en affirmant détenir ces données et en exigeant de l'argent contre leur non-publication. L'entreprise a déposé une déclaration auprès de la SEC, rapportée par The Record et BreachNews.
+
+Selon la déclaration, l'incident « résulte des tactiques sophistiquées d'ingénierie sociale de l'acteur malveillant, notamment l'usurpation de l'identité de personnel de l'entreprise dans des communications avec un salarié afin d'obtenir un accès non autorisé à des informations bancaires et clients ». Cette phrase est la partie la plus importante de l'affaire, car elle signifie que l'attaque n'a pas commencé par une faille de serveur ni un mot de passe volé, mais par un appel ou un message qui semblait venir d'un collègue.
+
+L'enquête a établi que l'attaquant n'a pas pu atteindre les fonds des clients, mais a trouvé un chemin vers un compte cloud externe contenant des dossiers bancaires, et a exfiltré des données les 25 et 26 novembre. Les données volées comprennent des noms, des numéros de compte, des adresses, des numéros de sécurité sociale et des pièces d'identité officielles.
+
+L'entreprise dit croire que l'acteur malveillant n'a plus accès au compte cloud externe ni la capacité d'atteindre des informations bancaires par les moyens utilisés dans l'incident. Elle indique avoir contacté les forces de l'ordre fédérales et avoir décidé d'informer la SEC après avoir conclu que l'incident aurait des conséquences juridiques, financières et de réputation. Aucun groupe de pirates n'a revendiqué l'attaque.
+
+Un détail mérite attention : la déclaration parle d'un « compte cloud externe », autrement dit les dossiers n'étaient pas dans le réseau central de la banque mais dans un environnement cloud séparé. Cette architecture est courante car elle facilite et allège le travail, mais elle crée une surface supplémentaire qui n'est pas toujours surveillée aussi strictement que le système central. Un attaquant qui échoue contre le cœur peut réussir contre la copie placée ailleurs.
+
+Il aide aussi de comprendre pourquoi les banques détiennent ces champs. Un numéro de sécurité sociale est légalement exigé aux États-Unis pour ouvrir un compte et déposer des déclarations fiscales, et un numéro de compte est nécessaire à chaque virement. La banque ne peut pas fonctionner sans ces données, et l'erreur n'est pas de les détenir mais qu'une partie extérieure y soit parvenue via un compte cloud qui en portait une copie. Ce point revient dans les incidents financiers : les sauvegardes, les copies analytiques et les copies cloud sont souvent traitées comme moins sensibles que l'original, alors qu'elles contiennent les mêmes données.
+
+La liste volée est exactement ce qu'utilise la fraude à l'identité financière : un nom, une adresse, un numéro de compte, un numéro de sécurité sociale et un document d'identité. Un numéro de sécurité sociale américain n'est changé que dans de rares cas et accompagne son titulaire toute sa vie, ce qui rend sa fuite plus dangereuse qu'une carte que l'on peut annuler. Avec le numéro de compte et l'adresse, un fraudeur peut construire un appel convaincant avec la banque ou un autre organisme demandant une vérification.
+
+Le moment mérite aussi une pause. L'incident a été découvert le 26 novembre et la déclaration réglementaire est venue le 8 décembre, environ deux semaines plus tard. L'entreprise dit avoir déclaré après avoir conclu que l'incident avait des conséquences importantes, ce qui est le critère habituel de divulgation. Mais l'écart entre le jour de la découverte et le jour de l'annonce est l'écart pendant lequel les clients sont exposés sans le savoir, sans pouvoir changer un mot de passe, surveiller un compte ou geler leur crédit.
+
+Le schéma choisi par l'attaquant mérite aussi attention : vol, puis demande d'argent contre le silence, puis déclaration réglementaire. C'est de l'extorsion sans chiffrement, et c'est moins cher qu'un rançongiciel car cela n'exige de perturber aucun système et ne laisse pas de trace opérationnelle qui pousse une entreprise à réagir vite. Une institution qui refuse de payer a deux options : divulguer et absorber le coût, ou attendre. Cette entreprise a choisi de divulguer.
+
+Il aide de savoir que « l'ingénierie sociale » n'est pas une formule vague qui absout la technique. Elle décrit une attaque précise qui commence par un appel semblant venir de l'intérieur, et qui repose sur la connaissance des noms des salariés et des procédures de l'entreprise. La défense n'est pas un pare-feu mais des procédures de vérification qui ne sont pas laissées au jugement d'un salarié : une demande qui ne peut pas être exécutée par un seul canal, une confirmation depuis un numéro connu à l'avance et moins de droits pour les personnes qui peuvent être usurpées.
+
+Pour les clients, le premier pas est de surveiller les relevés et les rapports de crédit, de geler le crédit là où l'État le permet, et de se méfier de tout appel demandant de confirmer des données ou un code de vérification. Il est aussi pratique d'activer des alertes instantanées pour chaque mouvement de compte et de vérifier les coordonnées enregistrées auprès de la banque, car un fraudeur qui détient un numéro et une adresse tente souvent de changer le canal de contact avant de demander quoi que ce soit. Surtout, ne prenez pas le nom de l'appelant pour une preuve : le numéro à l'écran est aujourd'hui aussi falsifiable que le nom.
+
+Traduction automatique de l'original ; non relue par un rédacteur humain. L'édition en arabe est la version de référence.

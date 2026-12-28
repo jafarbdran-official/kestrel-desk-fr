@@ -1,0 +1,35 @@
+---
+title: "Égypte : 7,76 millions d'enregistrements de six universités publiques, et la bonne question parlementaire n'est pas de savoir si la fuite est vraie"
+date: "2026-12-24"
+category: "Fuites de données"
+slug: "blog-post"
+summary: "La députée Marwa Burayṣ, membre de la Chambre des représentants égyptienne, a déposé une demande d'information auprès des ministres des Communications et des Technologies de l'information et de l'Enseignement supérieur et de la Recherche scientifique, sur l'efficacité du dispositif de protection des données personnelles dans les organismes publics et sur la capacité des dépenses publiques de transformation numérique…"
+cover: "/assets/covers/blog-post.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+La députée Marwa Burayṣ, membre de la Chambre des représentants égyptienne, a déposé une demande d'information auprès des ministres des Communications et des Technologies de l'information et de l'Enseignement supérieur et de la Recherche scientifique, sur l'efficacité du dispositif de protection des données personnelles dans les organismes publics et sur la capacité des dépenses publiques de transformation numérique à sécuriser réellement les bases de données, selon ce qu'ont publié Al-Masry Al-Youm et Al-Nahar le 24 décembre. La demande s'appuie sur la circulation d'enregistrements électroniques attribués à six universités publiques, Le Caire, Benha, Kafr El-Cheikh, Vallée du Sud, Ville de Sadate et Al-Asher, pour un total annoncé proche de 7,76 millions d'enregistrements répartis sur 87 tables électroniques, contenant, selon ce qui circule, des données personnelles, académiques et administratives, dont des numéros nationaux, des données de passeport, des numéros de téléphone et des identifiants d'accès à certains systèmes.
+
+La députée a déclaré clairement que l'exactitude de ces informations et l'ampleur des données compromises n'ont pas été vérifiées de manière indépendante à ce jour, et que la sensibilité des données exige un examen technique indépendant établissant leur origine, leur lien avec les bases de données réelles des universités concernées, et l'existence éventuelle de vulnérabilités ou de manquements ayant permis l'accès. Cette distinction est le plus important de l'affaire : il s'agit d'une affirmation en circulation et non d'une annonce officielle, et celle qui demande l'enquête le dit elle-même.
+
+Mais la demande dépasse l'incident pour aller vers plus grand : un recensement des intrusions ayant touché des bases de données publiques sur trois ans. C'est la bonne question, et elle précède tout discours sur la confiance ou sur l'investissement dans la sécurité, car une institution qui ne sait ni combien d'incidents elle a connus ni quelles bases ont été touchées ne peut pas dire qu'elle protège quelque chose, ni mesurer ce que ses dépenses de numérisation ont acheté.
+
+La condition technique qui rend un tel incident possible se répète dans presque tout organisme public arabe : une base centrale réunissant numéros nationaux, données de passeport, téléphones et identifiants d'accès, accessible à un grand nombre d'agents, de prestataires et de sous-systèmes, et copiée pour la sauvegarde, l'analyse et le développement, jusqu'à ce que personne ne sache combien de copies existent ni où. Les 87 tables renvoient exactement à cela : non pas une table volée mais la forme d'une base entière, ce qui arrive généralement quand on prend une copie d'une base ou d'un environnement de développement relié à la production.
+
+Qui est réellement exposé ici ? L'étudiant, le diplômé, l'enseignant, et quiconque dont le numéro national figure dans ces enregistrements. Le danger majeur n'est pas le numéro seul, mais son union avec les données de passeport et les identifiants d'accès : ce trio ouvre des portes qu'un numéro seul n'ouvre pas, de l'usurpation d'identité dans les services publics à une tentative de voyage ou à un virement au nom d'autrui. Ceux qui se croient exposés sans l'être sont ceux qui n'ont jamais étudié ni travaillé dans ces six universités : une fuite dans une université n'est pas une fuite dans toutes, et confondre les deux consume l'attention publique et la détourne du risque réel.
+
+Une seconde couche traverse cette histoire d'une manière qui mérite une pause. Le 23 décembre, Youm7 a publié le détail de la politique d'usage responsable de l'intelligence artificielle dans les organismes publics annoncée par le ministère des Communications, et cette politique interdit d'héberger des données de sécurité nationale, des données publiques, personnelles et sensibles et des informations classifiées sur des infrastructures de cloud, sauf dans les limites permises par la législation et les contrôles nationaux et après obtention des autorisations de sécurité et de régulation nécessaires. La règle écrite existe donc, et la demande pose la question de l'application : les copies apparues dans des environnements externes étaient-elles couvertes par des autorisations, ou la règle est-elle restée sur le papier ?
+
+La décision qu'un responsable d'organisme public arabe devrait prendre après ce débat tient en quatre points. Premièrement, recenser les bases de données et non les systèmes : la question n'est pas combien de systèmes nous avons mais combien de bases portent des numéros nationaux et où sont leurs copies. Deuxièmement, réduire les champs : une base universitaire n'a pas besoin des données de passeport de chaque étudiant, et un champ dont personne n'a besoin est une surface d'attaque gratuite. Troisièmement, séparer les environnements de développement et d'analyse de la production pour qu'aucune donnée réelle n'y soit copiée. Quatrièmement, publier le nombre d'incidents au lieu de le cacher, car la divulgation ordonnée est la première condition de toute confiance, et le secret aggrave chaque fuite ultérieure parce qu'elle arrive après que les gens ont bâti leurs décisions sur une information incomplète.
+
+Un point sur la protection des données en Égypte demeure : la loi n° 151 de 2020 a posé le cadre, comme l'a noté la députée, mais c'est la pratique qui se mesure, et la demande d'information elle-même indique que la question reste ouverte au parlement.
+
+Ce que nous ne savons pas : si les enregistrements en circulation sont réels, combien de personnes ils contiennent réellement, qui les a sortis, si les universités et les régulateurs ont été informés et si une enquête officielle a été ouverte. Cet article n'y répond pas, et la députée non plus, et une réponse n'est pas une faveur de quiconque mais un droit pour toute personne dont le numéro national a été placé dans une table dont personne ne connaît la fin.
+
+### Articles liés
+
+DIAS, le système interbancaire grec : des numéros fiscaux et des comptes bancaires sortis, et l'entreprise qualifie la fuite de limitée
+
+KFC Japon : 17,45 millions de comptes sous enquête, et des numéros de cartes prépayées sortis avec leurs codes PIN
+
+IIS2Bleed : un 7,5 qui laisse fuir une clé avec laquelle un attaquant peut signer à votre place

@@ -1,0 +1,29 @@
+---
+title: "Une application fermée depuis des années dont les données restent chez un ancien prestataire : la leçon de Koufu, fermer un service n'est pas l'effacer"
+date: "2026-12-15"
+category: "Fuites de données"
+slug: "une-application-fermee-depuis-des-annees-dont-les"
+summary: "Le 15 décembre, l'exploitant de foodcourts singapourien Koufu a confirmé qu'une fuite le 26 mai avait touché son EAT App abandonnée, et qu'un tiers non autorisé a accédé à une sauvegarde archivée hébergée par un ancien prestataire informatique externe, selon le Straits Times."
+cover: "/assets/covers/une-application-fermee-depuis-des-annees-dont-les.webp"
+tags: ["Technologie", "Fuites de données"]
+---
+
+Le 15 décembre, l'exploitant de foodcourts singapourien Koufu a confirmé qu'une fuite le 26 mai avait touché son EAT App abandonnée, et qu'un tiers non autorisé a accédé à une sauvegarde archivée hébergée par un ancien prestataire informatique externe, selon le Straits Times. Le journal rapporte que les enregistrements exposés comprenaient noms, adresses électroniques, numéros de mobile et mots de passe chiffrés, qu'aucune donnée de carte n'était concernée, et que le serveur ne contenait aucune donnée postérieure à avril 2022. L'entreprise a déclaré que l'incident était « entièrement contenu », que la base avait été supprimée avant le 30 septembre et qu'elle avait informé la commission de protection des données personnelles.
+
+L'incident est petit en nombre et grand en leçon. L'application n'existe plus, et un utilisateur ne peut pas ouvrir de compte pour changer un mot de passe, vérifier quoi que ce soit ou voir si son nom figure dans le fichier. Quand un service ferme, l'interface qui reliait l'utilisateur à l'entreprise disparaît, mais les données restent ailleurs : chez le prestataire, dans une sauvegarde, ou dans une archive dont plus personne n'est responsable.
+
+La condition technique ici est que la fin d'une relation avec un prestataire ne signifie pas la fin des données chez lui. L'ancien prestataire hébergeait la sauvegarde et l'a conservée après la fin du contrat et après la fermeture de l'application. Personne ne suit ce fichier d'ordinaire, car l'équipe projet a été dissoute, le responsable est parti et l'application a quitté la liste des priorités. C'est ainsi qu'une copie archivée devient plus importante que le système lui-même : personne ne la surveille, personne ne la met à jour, et personne ne sait qu'elle reste accessible.
+
+Les personnes exposées forment un groupe particulier : celles qui ont utilisé une application qui n'existe plus. Elles ne reçoivent normalement pas d'avis, car l'entreprise n'a peut-être pas leur adresse actuelle, et l'adresse enregistrée en 2021 peut être abandonnée. Les mots de passe chiffrés de l'époque peuvent être faibles aujourd'hui et réutilisés ailleurs, et c'est le vrai risque : pas des données de carte, mais une vieille clé pour une nouvelle porte.
+
+La décision pour une entreprise qui ferme un service tient en quatre points. Le premier est un registre des services abandonnés et de leurs données, pas seulement des services actifs. Le deuxième : que le contrat prévoie l'effacement à la fin de la relation et non « sur demande », avec preuve écrite. Le troisième : dire aux utilisateurs à la fermeture que leurs données seront effacées et quand, car c'est le seul moment où ils peuvent changer leurs mots de passe. Le quatrième : une revue un an après la fermeture, car les sauvegardes survivent aux projets.
+
+Le moment de la divulgation mérite une pause, car il fait partie de l'histoire. L'incident a eu lieu en mai et la confirmation publique en décembre. Le journal indique que l'entreprise l'a confirmé maintenant et que la base a été supprimée en septembre. Je ne sais pas, d'après les reportages, quand l'entreprise l'a appris pour la première fois, et c'est une différence matérielle : découvrir tard est une chose, notifier tard en est une autre. Le lecteur doit séparer les deux et poser la bonne question : quand l'a-t-on su, et quand le régulateur a-t-il été informé.
+
+Une note sur le prestataire est justifiée aussi, car elle se répète à chaque fois. Un prestataire compromis des années après la fin d'un contrat n'a pas été compromis « maintenant » : une porte est ouverte depuis. Une entreprise qui ferme un service et croit que la relation s'est terminée par une signature découvre que les données sont chez le prestataire et non dans son propre magasin, et que la responsabilité reste la sienne aux yeux du régulateur et des personnes dont les données ont été prises.
+
+Ce qu'un utilisateur doit faire est limité mais utile. D'abord changer le mot de passe partout où il a été réutilisé, car le chiffrement ne protège pas éternellement un mot de passe faible. Ensuite accepter que l'avis n'arrivera peut-être jamais et chercher des nouvelles de services utilisés dans le passé. Enfin traiter comme suspect tout message mentionnant l'application abandonnée, car qui a lu le fichier connaît le nom de l'application et sait que l'utilisateur peut l'avoir oubliée.
+
+Ce qui n'est pas connu doit être dit : l'entreprise n'a pas révélé le nombre d'utilisateurs touchés, comment la copie a été atteinte, combien de temps elle est restée exposée, ni si les mots de passe ont été cassés. Ce qui est établi, c'est qu'une application abandonnée a laissé ses données chez un ancien prestataire, que l'incident est devenu public sept mois plus tard, que l'entreprise dit l'avoir contenu et avoir supprimé la base, et que la leçon plus large est que la suppression doit être exigée, documentée et vérifiée, car les services finissent et les sauvegardes ne finissent pas d'elles-mêmes. Un utilisateur n'a aujourd'hui aucun moyen de vérifier quoi que ce soit par lui-même.
+
+Traduction automatique, non relue par un éditeur. La version arabe fait foi.
