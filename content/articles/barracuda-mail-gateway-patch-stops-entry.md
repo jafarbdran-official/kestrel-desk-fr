@@ -2,7 +2,7 @@
 title: "Barracuda colmate une faille de sa passerelle de messagerie : le correctif arrête l'entrée, pas l'intrus"
 date: "2026-12-19"
 category: "Vulnérabilités"
-slug: "blog-post_19"
+slug: "barracuda-mail-gateway-patch-stops-entry"
 summary: "Le 18 décembre, Barracuda Networks a annoncé une mise à jour de sécurité pour son appliance Email Security Gateway (ESG) fermant une vulnérabilité exploitée dans de vraies attaques, suivie sous CVE-2026-151754 et signalée par Mandiant."
 cover: "/assets/covers/blog-post_19.webp"
 tags: ["Barracuda", "passerelle de messagerie", "CVE-2026-151754", "exploitation", "correctifs"]
