@@ -1,20 +1,19 @@
 ---
 title: "Confidentialité"
 slug: "privacy"
-dir: "rtl"
-summary: "Confidentialité"
+summary: "Politique de confidentialité"
 ---
 
-هذا الموقع لا يجمع أي بيانات شخصية عن زواره.
+Ce site ne collecte aucune donnée personnelle sur ses visiteurs.
 
-**ما لا نجمعه:** لا حسابات ولا تسجيل ولا تعليقات ولا نشرة بريدية. لا نستخدم Google Analytics ولا أي أداة تتبّع أو إعلانات، ولا نضع أي كوكي.
+**Ce que nous ne collectons pas :** Pas de comptes, pas d'inscription, pas de commentaires, pas de newsletter. Nous n'utilisons ni Google Analytics ni aucun outil de suivi ou de publicité, et nous ne déposons aucun cookie.
 
-**ما يُحفظ على جهازك:** الخيار الوحيد المحفوظ هو وضع القراءة (ليلي أو نهاري)، ويبقى في متصفحك ولا يصل إلينا.
+**Ce qui est enregistré sur votre appareil :** Le seul réglage conservé est le mode de lecture (nuit ou jour) ; il reste dans votre navigateur et ne nous parvient pas.
 
-**الاستضافة:** الموقع مستضاف على GitHub Pages، والاستضافة تسجّل عناوين IP لأسباب أمنية وتشغيلية وفق سياساتها.
+**Hébergement :** Le site est hébergé sur GitHub Pages, et l'hébergeur enregistre les adresses IP pour des raisons de sécurité et d'exploitation, selon ses propres politiques.
 
-**الخطوط والملفات:** جميع الخطوط والملفات تُحمَّل من الموقع نفسه، ولا يرسل الموقع أي طلب إلى خدمة خارجية عند تصفّحه.
+**Polices et fichiers :** Toutes les polices et tous les fichiers sont chargés depuis le site lui-même, et le site n'envoie aucune requête à un service externe lorsque vous le parcourez.
 
-**البريد:** إذا راسلتنا على بريد الموقع، نحتفظ برسالتك للرد عليها فقط، ويمكنك طلب حذفها في أي وقت.
+**Courriel :** Si vous écrivez à l'adresse e-mail du site, nous conservons votre message uniquement pour y répondre, et vous pouvez en demander la suppression à tout moment.
 
-**للتواصل:** privacy@jafarbdran.com
+**Contact :** privacy@jafarbdran.com
