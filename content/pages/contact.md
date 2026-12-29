@@ -15,7 +15,7 @@ summary: "Adresses de correspondance officielles."
 
 <h2>Corrections</h2>
 
-Envoyez le lien de l'article et la description du problème à <a href="mailto:contact@jafarbdran.com">contact@jafarbdran.com</a> ; les demandes sont traitées selon la [charte éditoriale](/p/editorial-policy.html).
+Envoyez le lien de l'article et la description du problème à [contact@jafarbdran.com](mailto:contact@jafarbdran.com) ; les demandes sont traitées selon la [charte éditoriale](/p/editorial-policy.html).
 
 <h2>Site officiel</h2>
 
