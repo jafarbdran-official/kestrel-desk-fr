@@ -12,4 +12,4 @@ Il écrit ici sur les fuites de données, les vulnérabilités, les rançongicie
 
 Ceci est l'édition française de son site d'actualités. Elle est traduite de l'original arabe, qui fait référence en cas de divergence. Il est membre de la Fédération internationale des journalistes (IFJ).
 
-Pour la correspondance et les corrections : <a href="/p/contact.html">contact</a>.
+Pour la correspondance et les corrections : [contact](/p/contact.html).

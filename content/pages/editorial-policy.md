@@ -22,7 +22,7 @@ Les éditions non arabes sont traduites automatiquement depuis le texte arabe et
 
 Lorsqu'un article publié est erroné, l'article lui-même est corrigé et la correction est signalée en bas avec sa date. Les articles ne sont ni supprimés ni réécrits en silence. Une erreur substantielle fait l'objet d'un avertissement en tête.
 
-Pour signaler une erreur : <a href="/p/contact.html">contact</a> avec le lien de l'article et la description du problème.
+Pour signaler une erreur : [contact](/p/contact.html) avec le lien de l'article et la description du problème.
 
 <h2>Images</h2>
 
