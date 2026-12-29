@@ -1,105 +1,106 @@
 {
- "lang": "fr",
- "dir": "ltr",
- "name": "Jafar Bdran",
- "tagline": "TECHNOLOGIE & CYBERSÉCURITÉ",
- "author": "Jafar Bdran",
- "origin": "https://fr-news.jafarbdran.com",
- "desc": "Actualités cybersécurité et technologie : attaques, vulnérabilités, fuites de données et vie privée, par le journaliste Jafar Bdran.",
- "nav": [
-  "Technologie",
-  "Fuites de données",
-  "Rançongiciels",
-  "Sécurité des entreprises",
-  "Vie privée",
-  "Vulnérabilités",
-  "Appareils"
- ],
- "sections": {
-  "Technologie": [
-   "tech-news",
-   "Ce qui bouge dans la technologie : plateformes, entreprises et décisions qui touchent les utilisateurs."
+  "lang": "fr",
+  "dir": "ltr",
+  "name": "Jafar Bdran",
+  "tagline": "TECHNOLOGIE & CYBERSÉCURITÉ",
+  "author": "Jafar Bdran",
+  "origin": "https://fr-news.jafarbdran.com",
+  "desc": "Actualités cybersécurité et technologie : attaques, vulnérabilités, fuites de données et vie privée, par le journaliste Jafar Bdran.",
+  "nav": [
+    "Technologie",
+    "Fuites de données",
+    "Rançongiciels",
+    "Sécurité des entreprises",
+    "Vie privée",
+    "Vulnérabilités",
+    "Appareils"
   ],
-  "Fuites de données": [
-   "data-leaks",
-   "Intrusions et fuites qui ont touché les données des gens : ce qui est sorti, qui l'a reconnu et ce qui reste non confirmé."
+  "sections": {
+    "Technologie": [
+      "tech-news",
+      "Ce qui bouge dans la technologie : plateformes, entreprises et décisions qui touchent les utilisateurs."
+    ],
+    "Fuites de données": [
+      "data-leaks",
+      "Intrusions et fuites qui ont touché les données des gens : ce qui est sorti, qui l'a reconnu et ce qui reste non confirmé."
+    ],
+    "Rançongiciels": [
+      "ransomware",
+      "Groupes de rançongiciel et leurs victimes : qui a payé, qui a refusé et ce que dit vraiment une déclaration officielle."
+    ],
+    "Sécurité des entreprises": [
+      "corporate-security",
+      "Des incidents qui commencent chez un seul prestataire et atteignent des milliers d'organisations."
+    ],
+    "Vie privée": [
+      "privacy",
+      "Ce qui est collecté sur vous, qui peut le conserver et comment réduire ce qui sort de vos mains."
+    ],
+    "Vulnérabilités": [
+      "vulnerabilities",
+      "Failles et bugs : gravité, personnes touchées et si le correctif est réellement arrivé."
+    ],
+    "Appareils": [
+      "devices",
+      "Téléphones, ordinateurs et accessoires : annonces, mises à jour et essais."
+    ],
+    "Articles": [
+      "articles",
+      "Analyses plus longues : l'histoire derrière la nouvelle."
+    ],
+    "Recherche": [
+      "research",
+      "Recherches et rapports approfondis en cybersécurité et information."
+    ]
+  },
+  "t": {
+    "menu": "Menu",
+    "search_ph": "Rechercher sur ce site…",
+    "no_results": "Aucun résultat",
+    "try_again": "Essayez un autre mot",
+    "search_failed": "Recherche indisponible",
+    "lead": "À la une",
+    "latest": "Dernières publications",
+    "all": "Tout",
+    "rss": "RSS",
+    "home": "Accueil",
+    "related": "Articles liés",
+    "share": "Partager :",
+    "copy": "Copier le lien",
+    "copied": "Copié",
+    "read": "min de lecture",
+    "items": "articles",
+    "empty": "Rien ici pour l'instant. Cette rubrique se remplit avec le premier article.",
+    "about": "À propos de moi",
+    "policy": "Charte éditoriale et corrections",
+    "contact": "Contact",
+    "rights": "Tous droits réservés",
+    "terms": "Conditions d'utilisation et confidentialité sur",
+    "main_site": "le site principal",
+    "ifj": "Membre de la Fédération internationale des journalistes (IFJ)",
+    "nf_title": "Page introuvable",
+    "nf_text": "La page recherchée n'existe pas ou son adresse a changé.",
+    "nf_btn": "Aller à l'accueil",
+    "stub_chip": "En cours de migration",
+    "stub_text": "Cette page conserve une adresse de l'ancien site. L'article sera reconstruit ici dès que l'export complet sera disponible ; l'adresse et la date de publication restent identiques.",
+    "stub_link": "Le lire maintenant sur le site actuel",
+    "logo_alt": "Logo Jafar Bdran",
+    "mode": "Basculer jour et nuit",
+    "search": "Rechercher"
+  },
+  "months": [
+    "janvier",
+    "février",
+    "mars",
+    "avril",
+    "mai",
+    "juin",
+    "juillet",
+    "août",
+    "septembre",
+    "octobre",
+    "novembre",
+    "décembre"
   ],
-  "Rançongiciels": [
-   "ransomware",
-   "Groupes de rançongiciel et leurs victimes : qui a payé, qui a refusé et ce que dit vraiment une déclaration officielle."
-  ],
-  "Sécurité des entreprises": [
-   "corporate-security",
-   "Des incidents qui commencent chez un seul prestataire et atteignent des milliers d'organisations."
-  ],
-  "Vie privée": [
-   "privacy",
-   "Ce qui est collecté sur vous, qui peut le conserver et comment réduire ce qui sort de vos mains."
-  ],
-  "Vulnérabilités": [
-   "vulnerabilities",
-   "Failles et bugs : gravité, personnes touchées et si le correctif est réellement arrivé."
-  ],
-  "Appareils": [
-   "devices",
-   "Téléphones, ordinateurs et accessoires : annonces, mises à jour et essais."
-  ],
-  "Articles": [
-   "articles",
-   "Analyses plus longues : l'histoire derrière la nouvelle."
-  ],
-  "Recherche": [
-   "research",
-   "Recherches et rapports approfondis en cybersécurité et information."
-  ]
- },
- "t": {
-  "menu": "Menu",
-  "search_ph": "Rechercher sur ce site…",
-  "no_results": "Aucun résultat",
-  "try_again": "Essayez un autre mot",
-  "search_failed": "Recherche indisponible",
-  "lead": "À la une",
-  "latest": "Dernières publications",
-  "all": "Tout",
-  "rss": "RSS",
-  "home": "Accueil",
-  "related": "Articles liés",
-  "share": "Partager :",
-  "copy": "Copier le lien",
-  "copied": "Copié",
-  "read": "min de lecture",
-  "items": "articles",
-  "empty": "Rien ici pour l'instant. Cette rubrique se remplit avec le premier article.",
-  "about": "À propos",
-  "policy": "Charte éditoriale et corrections",
-  "contact": "Contact",
-  "rights": "Tous droits réservés",
-  "terms": "Conditions d'utilisation et confidentialité sur",
-  "main_site": "le site principal",
-  "ifj": "Membre de la Fédération internationale des journalistes (IFJ)",
-  "nf_title": "Page introuvable",
-  "nf_text": "La page recherchée n'existe pas ou son adresse a changé.",
-  "nf_btn": "Aller à l'accueil",
-  "stub_chip": "En cours de migration",
-  "stub_text": "Cette page conserve une adresse de l'ancien site. L'article sera reconstruit ici dès que l'export complet sera disponible ; l'adresse et la date de publication restent identiques.",
-  "stub_link": "Le lire maintenant sur le site actuel",
-  "logo_alt": "Logo Jafar Bdran",
-  "mode": "Basculer jour et nuit",
-  "search": "Rechercher"
- },
- "months": [
-  "janvier",
-  "février",
-  "mars",
-  "avril",
-  "mai",
-  "juin",
-  "juillet",
-  "août",
-  "septembre",
-  "octobre",
-  "novembre",
-  "décembre"
- ]
+  "person_desc": "Je suis Jafar Bdran, chercheur en sécurité et journaliste spécialisé en cybersécurité et médias numériques."
 }
