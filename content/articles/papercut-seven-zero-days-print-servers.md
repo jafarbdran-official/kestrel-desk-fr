@@ -1,6 +1,6 @@
 ---
 title: "PaperCut corrige sept failles exploitées sur des serveurs d'impression exposés à internet"
-date: "2026-12-30"
+date: "2026-12-30T09:56:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "papercut-seven-zero-days-print-servers"
 summary: "PaperCut a publié le 29 décembre deux mises à jour de sécurité, 26.0.8 et 25.0.15, qui corrigent sept vulnérabilités utilisées par des attaquants sur des serveurs d'impression accessibles depuis"
