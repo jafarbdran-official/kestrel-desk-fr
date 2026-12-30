@@ -1,0 +1,27 @@
+---
+title: "Indonésie: un rançongiciel contre le registre national de population et « aucune preuve de fuite » au sixième jour"
+date: "2026-12-30T15:36:03+03:00"
+category: "هجمات الفدية"
+slug: "indonesia-dukcapil-ransomware-registry"
+summary: "La Direction générale de la population et de l'état civil du ministère indonésien de l'intérieur a indiqué qu'une attaque par rançongiciel avait été détectée le 24 décembre contre des serveurs anciens dans plusieurs bureaux d'état civil de districts et de villes, ainsi que contre"
+cover: "/assets/covers/indonesia-dukcapil-ransomware-registry.webp"
+tags: ["Indonésie", "registre de population", "rançongiciel", "détection précoce", "sauvegardes", "services publics", "divulgation"]
+---
+
+La Direction générale de la population et de l'état civil du ministère indonésien de l'intérieur a indiqué qu'une attaque par rançongiciel avait été détectée le 24 décembre contre des serveurs anciens dans plusieurs bureaux d'état civil de districts et de villes, ainsi que contre des serveurs de soutien au centre de données. Le directeur général Teguh Setyabudi a déclaré à Tempo le 28 décembre que le blocage avait été appliqué le jour même dans 514 bureaux régionaux du pays, que tous les bureaux provinciaux fonctionnaient de nouveau et que 446 des 514 bureaux de district et de ville recevaient à nouveau le public progressivement.
+
+Le chiffre 514 est la nouvelle, pas le nom du logiciel malveillant. Le registre de population indonésien n'est pas une base administrative: c'est la source sur laquelle reposent la carte d'identité électronique, les actes de naissance, les cartes de famille, les registres de mariage et de divorce, et dont dépendent le portail de protection sociale, l'enregistrement des cartes SIM et la signature électronique. Quand il tombe dans 514 bureaux en un jour, le citoyen ne perd pas un service numérique: il perd la capacité de prouver qui il est.
+
+Le gouvernement a déclaré que l'analyse initiale des journaux ne montre aucun indice de fuite de données de population, que l'examen forensique continue et qu'il n'a identifié ni l'acteur, ni la famille de rançongiciel, ni le motif. La formulation est précise et doit être lue telle quelle: « aucune preuve pour l'instant » n'est pas « rien n'a fuité ». La différence décide si le citoyen affronte une panne ou un vol massif d'identité non encore découvert.
+
+L'avertissement de l'expert publié par Kompas le 30 décembre compte ici. Ardi Sutedja, président du Forum indonésien de cybersécurité, a dit que la détection précoce ne fonctionnait pas, qu'on n'en parlait jamais, et que le gouvernement avait agi après l'effondrement du service et non avant. Il a ajouté que les bandes de rançongiciel n'attaquent pas le premier jour: elles s'infiltrent, cartographient le réseau, volent des identifiants et plantent un accès persistant pendant des jours avant de chiffrer.
+
+Cette phrase est la clé. Si l'attaquant était à l'intérieur des jours avant le 24 décembre, la bonne question n'est pas de savoir si des données ont fuité le jour de la découverte, mais si elles ont été copiées avant le chiffrement. Dans la plupart des opérations modernes, la copie vient d'abord, car le groupe a besoin d'un levier quand la négociation échoue. « Aucune preuve dans les journaux » signifie donc que les journaux examinés ne montrent pas de copie, non qu'il n'y en a pas eu.
+
+Qui est réellement exposé? Tout citoyen indonésien titulaire d'une carte d'identité électronique, soit des centaines de millions de personnes, car le registre national est la référence que tous acceptent. Le second exposé est chaque institution qui en dépend: une banque qui ouvre un compte, un opérateur qui enregistre une SIM, un programme d'aide qui vérifie l'éligibilité. Et celui qui se croit hors de portée est le petit bureau local qui dit n'avoir aucune donnée, alors qu'il est une fenêtre sur le centre et le chemin par lequel l'infection a atteint 514 bureaux.
+
+La décision pour une institution publique compte cinq points, tous connus des équipes techniques et presque toujours appliqués après coup. D'abord la séparation des réseaux, pour qu'un bureau d'un district éloigné n'atteigne le cœur du registre que par une interface définie. Ensuite une détection précoce réelle: surveiller le trafic interne et alerter sur un comportement étrange avant le chiffrement, non surveiller la disponibilité après la chute. Puis des sauvegardes hors ligne avec restauration testée, car une sauvegarde connectée est chiffrée avec l'original. Ensuite la rotation des identifiants après tout incident, car celui qui a planté un accès persistant revient avec un ancien mot de passe. Enfin une divulgation par étapes, avec dates et chiffres, et non un communiqué au début suivi du silence.
+
+Au citoyen, il est utile de garder des copies papier ou photographiées de ses documents essentiels, de ne pas dépendre d'une seule application pour prouver son identité et de se méfier dans les semaines à venir de tout contact demandant des données d'identité au prétexte de « compenser la panne ». Les grands incidents produisent toujours une vague de fraude qui emprunte le nom de l'institution.
+
+La leçon au-delà de l'Indonésie: un État qui fait du registre d'identité de ses citoyens une porte unique pour tous les services crée une efficacité réelle et, en même temps, une cible unique qui n'a besoin de tomber qu'une fois. La question n'est pas de savoir si elle tombera, mais si elle tombera après avoir testé sa restauration depuis une copie propre.
