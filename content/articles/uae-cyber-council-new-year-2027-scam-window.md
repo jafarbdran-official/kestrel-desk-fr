@@ -1,0 +1,35 @@
+---
+title: "Le Conseil de cybersécurité des Émirats renouvelle son avertissement du Nouvel An : les fêtes font désormais partie du plan d'attaque"
+date: "2026-12-31T22:03:14+03:00"
+category: "الخصوصية"
+slug: "uae-cyber-council-new-year-2027-scam-window"
+summary: "Le Conseil de cybersécurité du gouvernement des Émirats arabes unis a renouvelé le 31 décembre ses recommandations aux entités publiques et privées et aux particuliers pour élever la vigilance et la préparation numériques pendant les fêtes de fin d'année et les célébrations de 20"
+cover: "/assets/covers/uae-cyber-council-new-year-2027-scam-window.webp"
+tags: ["Émirats", "Conseil de cybersécurité", "Nouvel An", "hameçonnage", "codes de vérification", "vérification en deux étapes", "fraude en ligne"]
+---
+
+Le Conseil de cybersécurité du gouvernement des Émirats arabes unis a renouvelé le 31 décembre ses recommandations aux entités publiques et privées et aux particuliers pour élever la vigilance et la préparation numériques pendant les fêtes de fin d'année et les célébrations de 2027, indiquant que les périodes de fêtes connaissent habituellement une hausse des tentatives d'hameçonnage et de fraude en ligne visant les consommateurs et les acheteurs.
+
+Le Conseil a invité les utilisateurs à se méfier des messages, courriels ou liens promotionnels non sollicités promettant des prix ou des offres exclusives du Nouvel An, à vérifier la crédibilité des boutiques en ligne avant de saisir des données financières ou personnelles, à ne partager aucun code de vérification à usage unique et à activer la vérification en deux étapes pour protéger les comptes numériques et les plateformes bancaires. Au niveau institutionnel, il a indiqué que les équipes de réponse aux urgences cybernétiques travaillent sans interruption pendant les fêtes pour détecter les menaces et assurer la continuité des services dans l'énergie, la banque, les télécommunications, les transports et l'aviation.
+
+Le 25 décembre, le Conseil avait déjà demandé à toutes les entités de relever leur niveau d'alerte, d'activer les plans de réponse aux incidents et de signaler immédiatement par les canaux officiels, en nommant sept secteurs : le gouvernement d'abord, puis l'énergie, l'éducation, la finance, la santé, les télécommunications et les transports. UAE Current, Fintech Gate et IBTimes ont rapporté les deux avertissements le 31 décembre.
+
+Ce qui est nouveau dans cette version de l'avertissement n'est pas son contenu mais son moment. Les fêtes ne sont pas une période où l'on travaille moins, mais une période où la structure de l'institution elle-même change : la moitié de l'équipe est absente, les droits passent à celui qui assure la permanence, les validations traversent une personne au lieu de trois, et la revue financière glisse vers l'année suivante. L'attaquant n'a pas besoin d'une nouvelle faille cette semaine, seulement de connaître le calendrier.
+
+C'est pourquoi le plus dangereux dans les messages de « prix du Nouvel An » n'est pas la cupidité qu'ils suscitent mais le moment où ils arrivent. Un message reçu un jour ouvrable est vérifié ; un message reçu la nuit d'une fête, lu sur un téléphone entre deux choses, est cliqué. La fraude des fêtes travaille sur l'attention, pas sur la naïveté.
+
+La mécanique se répète en quatre types. D'abord une boutique factice qui vend à un rabais irrésistible, prend la carte et n'envoie rien. Ensuite un message « votre colis n'a pas pu être livré » demandant une petite somme et les données de la carte, qui fonctionne parce que les gens attendent vraiment des colis cette semaine. Puis un lien de prix ou de sondage qui collecte des données ou installe une application. Enfin un code QR sur un autocollant ou une annonce menant à une page de paiement qui n'est pas celle qu'on croit.
+
+C'est dans le deuxième type que se trouve le détail le plus habile de ces campagnes : la page factice ne demande pas un gros montant, seulement des frais symboliques pour « reprogrammer la livraison », puis demande le code de vérification sous prétexte de confirmer l'opération. Le code ne confirme pas des frais minimes ; il autorise une opération plus importante exécutée à cet instant. Le lecteur croit accepter un dirham et accepte ce qu'il ne voit pas.
+
+Ce que les quatre ont en commun, c'est que la victime n'est pas piratée mais convaincue. C'est pourquoi la vérification en deux étapes est la dernière ligne qui reste, et aussi la plus attaquée, car le code à usage unique est devenu une signature : qui le détient agit en votre nom, même si votre mot de passe est intact. Partager le code avec « l'employé de la banque » n'est pas une négligence de détail, c'est signer un contrat qu'on n'a pas lu.
+
+Le quatrième type, le code QR, est le moins examiné parce que les gens ont appris à lui faire confiance partout : sur une table de restaurant, sur un parcmètre, sur une annonce. Un autocollant peut être posé sur un autre authentique et l'œil n'y voit aucune différence. La seule vérification possible est le nom de domaine que le code ouvre avant le paiement, non l'apparence de la page ensuite.
+
+La solution qui mérite d'être dite clairement ne réside pas seulement dans la vigilance de l'utilisateur. Tant que la sécurité dépend d'un code qui se lit, se transmet et se partage, quelqu'un le transmettra. L'alternative vers laquelle les plateformes se dirigent est de lier l'opération à un appareil précis et à une clé non transférable, de sorte que le code seul ne suffise plus. La vraie sécurité ne se demande pas à l'utilisateur chaque année ; elle se construit dans le système.
+
+Quatre gestes restent néanmoins entre les mains du lecteur cette semaine. Premièrement, ne saisissez pas vos données de carte dans une boutique atteinte par une annonce ou un message ; tapez vous-même l'adresse. Deuxièmement, ne partagez aucun code reçu avec quiconque au téléphone, y compris quelqu'un se disant de la banque, de la police ou d'un transporteur, car la banque ne le demande pas. Troisièmement, activez la vérification en deux étapes sur le courriel, WhatsApp et le compte bancaire, pas seulement à la banque. Quatrièmement, ouvrez votre relevé le 2 janvier et non le 15, car la contestation précoce est ce qui fait revenir l'argent.
+
+Pour les institutions, la question du premier matin est : qui était sur le système pendant les fêtes, qui a validé quoi, quel droit a été accordé temporairement et jamais retiré, et quel correctif a été reporté parce que « l'équipe est absente » ? Un gel des changements pendant les fêtes est une procédure saine, un gel des correctifs ne l'est pas, car l'attaquant ne respecte pas le calendrier des congés.
+
+Enfin, un avertissement répété chaque année ne se mesure pas au nombre de conseils qu'il contient mais à ce qui a changé après. Qui a lu l'avertissement de l'an dernier et n'a toujours pas activé la vérification en deux étapes ne profitera pas de la version de cette année. La différence entre un avertissement et la sensibilisation, c'est que le premier se lit et la seconde s'applique.
