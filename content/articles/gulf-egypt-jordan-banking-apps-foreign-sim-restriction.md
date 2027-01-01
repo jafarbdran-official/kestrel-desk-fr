@@ -1,12 +1,22 @@
 ---
 title: "Une SIM locale ou pas d'application : les banques du Golfe, d'Égypte et de Jordanie redessinent la confiance dans le téléphone du voyageur"
 date: "2027-01-01T00:05:56+03:00"
+updated: "2027-01-01T23:05:00+03:00"
 category: "أمن الشركات"
 slug: "gulf-egypt-jordan-banking-apps-foreign-sim-restriction"
 summary: "Depuis une semaine, un voyageur debout dans un aéroport étranger peut ouvrir l'application de sa banque et ne trouver qu'un refus. En Arabie saoudite, le comité d'information et de sensibilisation bancaires des banques saoudiennes a indiqué le 20 décembre que certains établisseme"
 cover: "/assets/covers/gulf-egypt-jordan-banking-apps-foreign-sim-restriction.webp"
 tags: ["applications bancaires", "itinérance internationale", "SIM locale", "fraude en ligne", "Arabie saoudite", "Égypte", "Jordanie", "Koweït", "protection des comptes"]
 ---
+Mise à jour, 1er janvier 2027
+
+La décision de la Banque centrale de Jordanie est entrée en vigueur aujourd'hui, 1er janvier 2027. De ce jour au 9 janvier, une application financière ou bancaire ne peut être utilisée depuis l'extérieur du royaume que via une ligne jordanienne avec itinérance internationale activée, comme l'avait annoncé la banque centrale le 27 décembre. L'accès revient via tous les réseaux locaux et internationaux à partir du 10 janvier, une fois que les banques et les sociétés de paiement électronique auront rempli des exigences techniques et de sécurité supplémentaires.
+
+Le directeur exécutif de l'unité de réponse aux incidents cybernétiques de la banque centrale pour le secteur financier et bancaire, Ibrahim Al-Shafei, a indiqué que la banque a imposé des exigences de sécurité obligatoires aux banques et aux prestataires de services financiers, et qu'une période de restriction antérieure a duré environ dix-sept jours sans toucher les transferts entrants des expatriés, se limitant à l'accès aux comptes et au mouvement de l'argent à l'intérieur, y compris le paiement de factures.
+
+Aucune intrusion n'a été annoncée dans l'un des trois pays. Le directeur général de la Banque nationale d'Égypte, Mohamed El-Etreby, a déclaré à la télévision que les banques égyptiennes n'ont pas été piratées et que les restrictions sont temporaires et préventives.
+
+Pour le voyageur aujourd'hui : activez l'itinérance sur votre ligne nationale avant de partir et laissez-la active, vérifiez auprès de votre banque si elle exige une SIM nationale et gardez un second canal vers votre compte, le centre d'appel restant disponible. La Banque centrale de Jordanie rappelle dans son communiqué que les banques et les sociétés de paiement ne demandent pas de mise à jour des données par des liens, et que le mot de passe et le code de vérification ne se partagent avec personne.
 
 Depuis une semaine, un voyageur debout dans un aéroport étranger peut ouvrir l'application de sa banque et ne trouver qu'un refus. En Arabie saoudite, le comité d'information et de sensibilisation bancaires des banques saoudiennes a indiqué le 20 décembre que certains établissements exigent une SIM émise par un opérateur saoudien pour accéder à leurs applications depuis l'étranger, et que la mesure est préventive afin de protéger les comptes, les fonds et les données. En Égypte, Banque Misr a commencé à appliquer la condition le 28 décembre, et la Banque nationale d'Égypte et la Commercial International Bank ont annoncé des mesures similaires limitant l'usage de leurs applications depuis l'étranger à une SIM égyptienne dont l'itinérance internationale est activée. En Jordanie, la banque centrale a annoncé le 27 décembre que du 1er au 9 janvier 2027 l'accès aux applications financières et bancaires depuis l'étranger sera limité aux lignes jordaniennes dont l'itinérance est activée, et que l'accès reviendra sur tous les réseaux locaux et internationaux à partir du 10 janvier, une fois que les banques et les sociétés de paiement électronique auront rempli des exigences techniques et de sécurité supplémentaires.
 
