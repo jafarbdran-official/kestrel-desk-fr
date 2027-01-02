@@ -2,6 +2,7 @@
 title: "Une fausse page de réservation d’invité : comment les think tanks sont visés dans la langue des invitations de presse"
 date: "2026-12-18"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "une-fausse-page-de-reservation-d-invite-comment-les"
 summary: "Le 17 décembre, la société de cybersécurité Iru a publié un rapport sur une campagne d'espionnage qu'elle attribue avec une confiance modérée à un groupe lié au gouvernement iranien, visant des chercheurs et d'anciens responsables via des sites ressemblant à CBS News et à l'Atlantic Council, dont de faux formulaires de réservation d'invité et d'inscription à des réunions."
 cover: "/assets/covers/une-fausse-page-de-reservation-d-invite-comment-les.webp"
