@@ -2,6 +2,7 @@
 title: "Préparez-vous à la possibilité d'une coupure d'internet : ce qu'il faut faire maintenant, avant que le réseau ne s'arrête"
 date: "2027-01-02T17:13:05+03:00"
 category: "أخبار تقنية"
+sections: ["Cyberguerre"]
 slug: "gulf-internet-outage-submarine-cables-preparedness"
 summary: "Alors que les tensions montent dans la région, la possibilité que des câbles sous-marins d'internet ou des infrastructures de télécommunications soient visés reste ouverte, ce qui pourrait provoquer de larges perturbations des services d'internet et de communications, et peut-êtr"
 cover: "/assets/covers/gulf-internet-outage-submarine-cables-preparedness.webp"
