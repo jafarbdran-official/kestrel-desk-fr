@@ -2,6 +2,7 @@
 title: "De l'intrusion au contrôle total en treize heures : comment les cadres agentiques ont changé ce que signifie corriger"
 date: "2026-12-15"
 category: "Vulnérabilités"
+sections: ["Cyberguerre"]
 slug: "de-l-intrusion-au-controle-total-en-treize-heures"
 summary: "Le 14 décembre, l'Associated Press a rapporté, citant des recherches de trois sociétés de cybersécurité, que plusieurs agences fédérales, étatiques et locales américaines avaient été visées par des attaques exploitant une vulnérabilité récemment révélée dans un logiciel Microsoft, que les chercheurs décrivaient une campagne pilotée par l'intelligence artificielle ayant donné aux attaquants accès à un large éventail…"
 cover: "/assets/covers/de-l-intrusion-au-controle-total-en-treize-heures.webp"
