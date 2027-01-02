@@ -1,12 +1,22 @@
 ---
 title: "Des clés qui entrent dans votre tenant sans mot de passe : une faille entre locataires dans la console Foxit a ouvert les portes Microsoft de ses clients"
 date: "2027-01-01T11:06:06+03:00"
+updated: "2027-01-02T12:06:00+03:00"
 category: "ثغرات وبرمجيات"
 slug: "foxit-admin-console-cross-tenant-entra-secrets"
 summary: "Foxit a annoncé le 31 décembre informer ses clients d'un incident de sécurité touchant des systèmes Foxit, dont la console d'administration, que des attaquants ont accédé à certains paramètres d'intégration et identifiants de clients et que l'ampleur totale est en cours d'investi"
 cover: "/assets/covers/foxit-admin-console-cross-tenant-entra-secrets.webp"
 tags: ["Foxit", "Entra ID", "faille entre locataires", "secrets client", "authentification unique", "synchronisation d'annuaire", "chaîne d'approvisionnement", "Microsoft 365", "cloud", "Huntress"]
 ---
+Mise à jour, 2 janvier 2027
+
+Le 1er janvier, Foxit a élargi la portée de l'incident annoncé le 31 décembre. Alors que la console d'administration Foxit était le système touché déclaré, l'entreprise a indiqué que son enquête avait identifié une activité non autorisée dans Foxit eSign, Foxit Account et certains systèmes internes, et que l'incident « n'est pas encore totalement contenu ».
+
+Les chiffres publiés sont entièrement nouveaux. Les informations de configuration de connexion d'environ 11 000 organisations clientes ont pu être consultées, et l'on estime que 4 500 à 5 000 d'entre elles pourraient avoir des identifiants de fournisseurs d'identité exposés. Au moins 114 organisations ont signalé un usage réel ou tenté des identifiants. Dans eSign, 920 comptes ont été consultés, dont environ 889 comptes d'essai, et l'enquête a confirmé 52 téléchargements non autorisés de documents depuis des comptes de test internes de Foxit, sans information client, ainsi qu'un usage non autorisé confirmé d'un identifiant d'API.
+
+Ce qui a pu être touché, selon le communiqué : noms et adresses électroniques des clients, identifiants d'intégration pour Microsoft, Google, Okta et d'autres fournisseurs d'identité, clés d'API de certains services, jetons de connexion associés à Foxit Account, et documents clients dans certains comptes eSign. L'entreprise dit enquêter sur l'accès éventuel aux mots de passe, mais confirme à ce stade qu'aucun mot de passe eSign ou eSign Genie n'a été compromis.
+
+Pour un client, ce qui change en pratique : changer le mot de passe ne suffit pas et n'invalide pas les jetons déjà délivrés, et des clés d'API peuvent être en service sans que personne ne sache qu'elles existent. Les étapes demandées : supprimer tous les secrets de synchronisation d'annuaire dans Entra, y compris les anciens et les secrets de remplacement, ne pas en créer de nouveau ni reprendre la synchronisation avant confirmation de Foxit, revoir la configuration d'authentification unique avec l'administrateur du fournisseur d'identité, révoquer et remplacer les clés d'API eSign, et exporter les journaux de connexion et d'audit avant expiration et les examiner à la recherche d'accès inattendus, y compris l'adresse connue de l'attaquant, sans limiter l'examen à celle-ci.
 
 Foxit a annoncé le 31 décembre informer ses clients d'un incident de sécurité touchant des systèmes Foxit, dont la console d'administration, que des attaquants ont accédé à certains paramètres d'intégration et identifiants de clients et que l'ampleur totale est en cours d'investigation. Dans son communiqué, l'entreprise indique avoir détecté le 29 décembre à 14h52 heure du Pacifique une activité inhabituelle dans la console attribuée à des acteurs malveillants, que l'enquête a relié cette activité à un incident de reconnaissance distinct du 24 novembre, que les attaquants ont exploité une vulnérabilité d'autorisation entre locataires pour atteindre des paramètres d'intégration et identifiants de certains clients, et qu'elle a aussi observé des connexions non autorisées à des applications Microsoft Entra ID. Elle ajoute n'avoir à ce jour aucune preuve que les attaquants se soient connectés directement à la console d'un client touché.
 
