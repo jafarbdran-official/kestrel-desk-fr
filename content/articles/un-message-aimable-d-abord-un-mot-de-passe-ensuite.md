@@ -2,6 +2,7 @@
 title: "Un message aimable d’abord, un mot de passe ensuite : comment TA393 construit une relation avec une cible du Golfe avant de la dépouiller"
 date: "2026-12-16"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "un-message-aimable-d-abord-un-mot-de-passe-ensuite"
 summary: "Le 16 décembre, Proofpoint a publié une recherche sur un groupe d'espionnage qu'elle appelle TA393 : l'activité a été suivie de novembre 2025 à septembre 2026, et elle vise surtout des organisations gouvernementales, d'investissement et d'énergie aux Émirats arabes unis et en Arabie saoudite, ainsi que des cabinets de conseil, des cabinets d'avocats et des institutions de conseil qui travaillent avec elles."
 cover: "/assets/covers/un-message-aimable-d-abord-un-mot-de-passe-ensuite.webp"
