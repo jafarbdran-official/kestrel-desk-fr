@@ -2,6 +2,7 @@
 title: "Quand la valeur d'une intrusion se mesure en jours : comment les gardes-côtes philippins sont devenus la cible d'un espionnage qui suit la planification en temps réel"
 date: "2026-12-15"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "quand-la-valeur-d-une-intrusion-se-mesure-en-jours"
 summary: "Le 14 décembre, le Philippine Star a rapporté les conclusions d'une enquête d'une société de cybersécurité : une opération d'espionnage liée à la Chine a visé des organisations dans au moins 23 pays, les gardes-côtes philippins ont reçu plus de commandes de piratage que toute autre victime identifiée, et ce qui était recherché, ce sont des documents sur des déploiements en mer de Chine occidentale et sur des…"
 cover: "/assets/covers/quand-la-valeur-d-une-intrusion-se-mesure-en-jours.webp"
