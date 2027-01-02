@@ -2,6 +2,7 @@
 title: "Les raffineries d’Orlen tournent pendant que les paiements trébuchent : comment les systèmes d’un géant de l’énergie ont été bâtis pour fonctionner en île"
 date: "2026-12-17"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "les-raffineries-d-orlen-tournent-pendant-que-les"
 summary: "Mise à jour du 20 décembre 2026 : le ministre polonais du Numérique, Krzysztof Gawkowski, a confirmé le 18 décembre que l'attaque contre Orlen était une attaque par rançongiciel et que les services de sécurité de l'État aident l'entreprise, selon le journal The Record et le site Heise."
 cover: "/assets/covers/les-raffineries-d-orlen-tournent-pendant-que-les.webp"
