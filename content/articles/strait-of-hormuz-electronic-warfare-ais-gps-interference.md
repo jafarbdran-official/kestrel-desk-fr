@@ -2,6 +2,7 @@
 title: "Détroit d'Ormuz : un avertissement sur les interférences de navigation, et les navires appelés à signaler l'interférence elle-même"
 date: "2027-01-02T15:02:11+03:00"
 category: "أخبار تقنية"
+sections: ["Cyberguerre"]
 slug: "strait-of-hormuz-electronic-warfare-ais-gps-interference"
 summary: "Le 2 janvier, l'UKMTO britannique, chargée de la sécurité maritime, a publié un bref avis aux navires du détroit d'Ormuz : elle a connaissance d'« une activité militaire importante dans le détroit d'Ormuz », les marins doivent s'attendre à « des interférences électroniques élevée"
 cover: "/assets/covers/strait-of-hormuz-electronic-warfare-ais-gps-interference.webp"
