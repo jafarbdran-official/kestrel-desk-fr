@@ -2,6 +2,7 @@
 title: "L'électricité d'abord : comment la guerre a atteint l'Irak, la Syrie et le Liban avant tout cyberattaque documentée"
 date: "2027-01-02T17:05:09+03:00"
 category: "أمن الشركات"
+sections: ["Cyberguerre"]
 slug: "iran-war-iraq-syria-lebanon-telecom-power-internet"
 summary: "Le 2 janvier, les ministères de l'Électricité et des Ressources naturelles du gouvernement régional du Kurdistan ont annoncé que Dana Gas avait arrêté sa production en raison de la reprise de la guerre américano-israélienne contre l'Iran, et que cet arrêt avait coûté 3 000 mégawa"
 cover: "/assets/covers/iran-war-iraq-syria-lebanon-telecom-power-internet.webp"
