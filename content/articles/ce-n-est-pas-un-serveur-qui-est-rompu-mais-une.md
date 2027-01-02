@@ -2,6 +2,7 @@
 title: "Ce n’est pas un serveur qui est rompu mais une relation : comment le renseignement russe tente de prendre le compte Signal d’un fonctionnaire finlandais"
 date: "2026-12-18"
 category: "Vie privée"
+sections: ["Cyberguerre"]
 slug: "ce-n-est-pas-un-serveur-qui-est-rompu-mais-une"
 summary: "Le 17 décembre, le service finlandais de sécurité et de renseignement a annoncé que des services russes avaient tenté de s'emparer des comptes Signal de fonctionnaires finlandais travaillant sur la politique étrangère et de sécurité, selon Associated Press."
 cover: "/assets/covers/ce-n-est-pas-un-serveur-qui-est-rompu-mais-une.webp"
