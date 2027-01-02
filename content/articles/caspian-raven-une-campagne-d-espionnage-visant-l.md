@@ -2,6 +2,7 @@
 title: "Caspian Raven : une campagne d'espionnage visant l'énergie et la défense en Asie centrale et 36 organisations entre avril et novembre"
 date: "2026-12-13"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "caspian-raven-une-campagne-d-espionnage-visant-l"
 summary: "Check Point Research a mis au jour une campagne d'espionnage informatique visant des organisations de l'énergie, de la défense, du gouvernement et de l'aviation en Asie centrale et dans le Caucase. Suivie sous le nom de Caspian Raven, elle a visé 36 organisations et systèmes entre avril et début novembre 2026, avec des compromissions de réseau confirmées et des vols de données dans certains cas."
 cover: "/assets/covers/caspian-raven-une-campagne-d-espionnage-visant-l.webp"
