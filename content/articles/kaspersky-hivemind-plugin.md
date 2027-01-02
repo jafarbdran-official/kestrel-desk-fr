@@ -2,6 +2,7 @@
 title: "Kaspersky découvre HiveMind : un nouveau module malveillant en mémoire dans une campagne d'espionnage visant la Russie et la Biélorussie"
 date: "2026-12-08"
 category: "Vulnérabilités"
+sections: ["Cyberguerre"]
 slug: "kaspersky-hivemind-plugin"
 summary: "Des chercheurs de Kaspersky ont découvert un nouveau module jusque-là inconnu, nommé HiveMind, et relié trois portes dérobées à une campagne d'espionnage visant des entités en Russie et en Biélorussie, selon Security Affairs."
 cover: "/assets/covers/kaspersky-hivemind-plugin.webp"
