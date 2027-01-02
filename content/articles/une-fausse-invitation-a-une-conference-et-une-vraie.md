@@ -2,6 +2,7 @@
 title: "Une fausse invitation à une conférence et une vraie porte dérobée : une campagne iranienne cible les experts que les journalistes appellent sur l Iran"
 date: "2026-12-18"
 category: "Sécurité des entreprises"
+sections: ["Cyberguerre"]
 slug: "une-fausse-invitation-a-une-conference-et-une-vraie"
 summary: "Le 17 décembre, la société de sécurité Iru a publié un rapport selon lequel un groupe « probablement » lié au gouvernement iranien a construit des pages imitant CBS News et l'Atlantic Council pour pousser des cibles d'espionnage parmi d'anciens responsables et des universitaires à s'inscrire comme invités ou à réserver des réunions, selon CyberScoop."
 cover: "/assets/covers/une-fausse-invitation-a-une-conference-et-une-vraie.webp"
